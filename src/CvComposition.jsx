@@ -57,7 +57,7 @@ export function CvComposition() {
       <header>
         <section className="intro">
           <h1><span>KUMAR</span> SHANTANU</h1>
-          <p>Quantitative analyst at HSBC, working on pricing, risk, and large-scale quantitative analytics systems. Previously worked on regulatory and credit risk modeling (PD/LGD and EAD) for IFRS 9, CECL and CCAR usages at UBS and Citibank. Passionate about derivatives markets, volatility, and computational finance, with a strong focus on statistically sound, high-performance systems. Strong in production-grade Python, hands-on C++ and Rust, and solid DevOps exposure including Docker, Linux virtual machines, and automation.</p>
+          <p>Quantitative analyst at HSBC, working on pricing, risk, and large-scale quantitative analytics systems. Previously worked on regulatory and credit risk modeling (PD, LGD and EAD) for IFRS 9, CECL and CCAR usages at UBS and Citibank. Passionate about derivatives markets, volatility, and computational finance, with a strong focus on statistically sound, high-performance systems. Strong in production-grade Python, hands-on C++ and Rust, and solid DevOps exposure including Docker, Linux virtual machines, and automation.</p>
         </section>
         <aside className="contact-card" aria-label="Contact information">
           <div><ContactIcon type="wifi" /><a href="https://www.kumarshantanu.com">www.kumarshantanu.com</a></div>

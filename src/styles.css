@@ -65,7 +65,7 @@ header { position: absolute; top: 80px; left: 120px; right: 125px; height: 290px
 .certifications-section .timeline-line { display: none; }
 .certifications-section .timeline-copy { padding-left: 1px; }
 .certifications-section .timeline-copy p { margin-top: 12px; }
-.eligibility-section { margin-top: 18px; margin-left: -14px; width: 470px; }
+.eligibility-section { margin-top: -14px; margin-left: -14px; width: 470px; }
 .eligibility-section p { margin: 15px 0 0; color: #505053; font-size: 17px; line-height: 24px; }
 
 .experience-section { position: relative; }
