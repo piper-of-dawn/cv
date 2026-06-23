@@ -57,12 +57,12 @@ export function CvComposition() {
       <header>
         <section className="intro">
           <h1><span>KUMAR</span> SHANTANU</h1>
-          <p>Quantitative analyst at HSBC, working on pricing, risk, and large-scale quantitative analytics systems. Previously worked on regulatory and credit risk modeling (IFRS 9, CECL, CCAR, risk-based capital) at UBS and Citibank. Passionate about derivatives markets, volatility, and computational finance, with a strong focus on statistically sound, high-performance systems. Strong in production-grade Python, hands-on C++ and Rust, and solid DevOps exposure including Docker, Linux virtual machines, and automation; actively preparing for the CFA Program.</p>
+          <p>Quantitative analyst at HSBC, working on pricing, risk, and large-scale quantitative analytics systems. Previously worked on regulatory and credit risk modeling (PD/LGD and EAD) for IFRS 9, CECL and CCAR usages at UBS and Citibank. Passionate about derivatives markets, volatility, and computational finance, with a strong focus on statistically sound, high-performance systems. Strong in production-grade Python, hands-on C++ and Rust, and solid DevOps exposure including Docker, Linux virtual machines, and automation.</p>
         </section>
         <aside className="contact-card" aria-label="Contact information">
           <div><ContactIcon type="wifi" /><a href="https://www.kumarshantanu.com">www.kumarshantanu.com</a></div>
           <div><ContactIcon type="mail" /><a href="mailto:kumarshan25@gmail.com">kumarshan25@gmail.com</a></div>
-          <div><ContactIcon type="phone" /><a href="tel:+48723075325">+48 723075325</a></div>
+          <div><ContactIcon type="phone" /><a href="tel:+48884052851">+48 884052851</a></div>
           <div><ContactIcon type="pin" /><span>Krakow, Poland</span></div>
           <div><ContactIcon type="github" /><a href="https://github.com/piper-of-dawn">github.com/piper-of-dawn</a></div>
         </aside>
@@ -73,13 +73,14 @@ export function CvComposition() {
           <section className="skills-section">
             <SectionTitle>Current Skill Stack</SectionTitle>
             <h3 className="mini-title">Conceptual / Theoretical</h3>
-            <div className="skills"><Skill>Time Series Analysis</Skill></div>
-            <div className="skills"><Skill>Econometrics</Skill><Skill>Machine Learning</Skill></div>
+            <div className="skills"><Skill>Applied Statistics</Skill></div>
+            <div className="skills"><Skill>Econometrics</Skill><Skill>Computational Finance</Skill></div>
+            <div className="skills"><Skill>Fixed Income Pricing</Skill></div>
             <div className="skills"><Skill>Derivative Pricing</Skill></div>
-            <div className="skills"><Skill>Computational Finance</Skill></div>
             <h3 className="mini-title implementation">Implementation</h3>
-            <div className="skills"><Skill>DevOps</Skill><Skill>Python</Skill></div>
+            <div className="skills"><Skill>DevOps</Skill><Skill>Advanced Python</Skill></div>
             <div className="skills"><Skill>Rust</Skill><Skill>Linux</Skill></div>
+            <div className="skills"><Skill>C++</Skill></div>
           </section>
 
           <section className="education-section">

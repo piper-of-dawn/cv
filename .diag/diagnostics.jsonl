@@ -1,0 +1,1 @@
+{"file":"/home/karma/CV/src/CvComposition.jsx","line":1,"column":1,"severity":"HINT","source":"ts","code":6133,"message":"'React' is declared but its value is never read.","lineText":"import React from 'react';","contextBefore":[],"contextAfter":["import { staticFile } from 'remotion';","","export const CV_WIDTH = 1489;"]}
