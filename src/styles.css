@@ -4,14 +4,15 @@
 @font-face { font-family: 'Supreme'; src: url('../public/assets/fonts/Supreme-Medium.otf') format('opentype'); font-weight: 500; font-display: swap; }
 @font-face { font-family: 'Supreme'; src: url('../public/assets/fonts/Supreme-Bold.otf') format('opentype'); font-weight: 700; font-display: swap; }
 
-:root { color: #242224; background: #d8d7d4; font-synthesis: none; }
+:root { color: #242224; background: #ffffff; font-synthesis: none; }
 * { box-sizing: border-box; }
 html, body, #root { min-height: 100%; margin: 0; }
-body { overflow: auto; background: #d8d7d4; }
-.viewer-shell { position: relative; display: flex; min-height: 100vh; padding: 70px 24px 48px; align-items: flex-start; justify-content: center; background: #d8d7d4; }
-.app-shell { width: min(calc(100vw - 48px), calc((100vh - 118px) * 0.70736)); min-width: 320px; aspect-ratio: 1489 / 2105; margin-top: 14px; box-shadow: 0 12px 28px rgba(37, 35, 35, .2), 0 1px 2px rgba(37, 35, 35, .25); }
-.screen-download { position: fixed; z-index: 2; top: 23px; right: 28px; display: inline-flex; align-items: center; gap: 9px; padding: 11px 14px; border: 1px solid #4c4a4b; color: #29272a; background: rgba(252, 253, 234, .72); font-family: 'Berkeley Mono', monospace; font-size: 12px; letter-spacing: .5px; line-height: 1; text-decoration: none; text-transform: uppercase; backdrop-filter: blur(4px); }
-.screen-download span { font-size: 17px; line-height: .6; }
+body { overflow: auto; background: #ffffff; }
+.viewer-shell { position: relative; min-height: 100vh; padding: 1px 0 82px; background-color: #ffffff; background-image: radial-gradient(circle, rgba(58, 56, 55, .18) .7px, transparent .8px); background-size: 24px 24px; }
+.app-shell { width: min(1200px, calc(100vw - 190px)); min-width: 0; aspect-ratio: 1489 / 2105; margin: clamp(58px, 9vh, 112px) auto 0; box-shadow: 0 16px 38px rgba(37, 35, 35, .18), 0 1px 2px rgba(37, 35, 35, .24); }
+.print-document { display: none; }
+.screen-download { position: fixed; z-index: 2; top: 18px; right: 22px; display: inline-flex; align-items: center; gap: 7px; padding: 9px 11px; border: 1px solid rgba(48, 46, 47, .55); color: #302e2f; background: rgba(252, 253, 234, .68); font-family: 'Berkeley Mono', monospace; font-size: 12px; letter-spacing: .4px; line-height: 1; text-decoration: none; text-transform: uppercase; backdrop-filter: blur(4px); }
+.screen-download span { font-size: 15px; line-height: .6; }
 .screen-download:hover { color: #fcfdea; background: #302e2f; }
 .cv-page { position: relative; width: 1489px; height: 2105px; overflow: hidden; color: #302e2f; background: #fcfdea; font-family: 'Supreme', sans-serif; }
 a { color: #225980; text-decoration: none; }
@@ -101,4 +102,10 @@ header { position: absolute; top: 80px; left: 120px; right: 125px; height: 290px
   .viewer-shell { display: none !important; }
   .print-document { display: block !important; width: 210mm; height: 297mm; overflow: hidden; }
   .print-document .cv-page { transform: scale(.5333333333); transform-origin: top left; }
+}
+
+@media (max-width: 640px) {
+  .viewer-shell { padding-bottom: 32px; }
+  .app-shell { width: calc(100vw - 32px); margin: 58px auto 0; }
+  .screen-download { top: 12px; right: 14px; }
 }

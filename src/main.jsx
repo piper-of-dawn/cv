@@ -10,7 +10,7 @@ root.render(
   <>
     <main className="viewer-shell">
       <a className="screen-download" href="./Kumar-Shantanu-CV.pdf" download>
-        <span aria-hidden="true">↓</span> Download PDF
+        <span aria-hidden="true">↓</span> Download as PDF
       </a>
       <div className="app-shell">
         <Player
