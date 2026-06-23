@@ -59,13 +59,13 @@ header { position: absolute; top: 80px; left: 120px; right: 125px; height: 290px
 .timeline-item.bachelors .timeline-line { display: none; }
 .education-section .timeline-item { min-height: 235px; }
 .education-section .timeline-item.bachelors { min-height: 190px; }
-.certifications-section { margin-top: 25px; margin-left: -14px; width: 500px; }
+.certifications-section { position: relative; top: -48px; margin-top: 25px; margin-left: -14px; width: 500px; }
 .certifications-section .timeline-item { min-height: 168px; margin-top: 16px; }
 .certifications-section .timeline-logo { top: 0; left: 0; width: 58px; height: 58px; }
 .certifications-section .timeline-line { display: none; }
 .certifications-section .timeline-copy { padding-left: 1px; }
 .certifications-section .timeline-copy p { margin-top: 12px; }
-.eligibility-section { margin-top: -14px; margin-left: -14px; width: 470px; }
+.eligibility-section { position: relative; top: -48px; margin-top: -14px; margin-left: -14px; width: 470px; }
 .eligibility-section p { margin: 15px 0 0; color: #505053; font-size: 17px; line-height: 24px; }
 
 .experience-section { position: relative; }
