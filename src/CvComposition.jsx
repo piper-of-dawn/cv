@@ -1,0 +1,142 @@
+import React from 'react';
+import { staticFile } from 'remotion';
+
+export const CV_WIDTH = 1489;
+export const CV_HEIGHT = 2105;
+
+const asset = (file) => staticFile(`assets/logos/${file}`);
+
+function ContactIcon({ type }) {
+  if (type === 'wifi') return <svg viewBox="0 0 24 24"><path d="M2.4 8.7a15 15 0 0 1 19.2 0M5.5 12.1a10.3 10.3 0 0 1 13 0M8.8 15.5a5.5 5.5 0 0 1 6.4 0M12 19.1h.01"/></svg>;
+  if (type === 'mail') return <svg viewBox="0 0 24 24"><rect x="2.8" y="5.3" width="18.4" height="13.4" rx="1.1"/><path d="m3.5 6.2 8.5 6.9 8.5-6.9"/></svg>;
+  if (type === 'phone') return <svg viewBox="0 0 24 24"><path d="M6.5 2.8 9.3 7l-1.8 2.2c1.3 2.8 3.4 4.9 6.2 6.2l2.2-1.8 4.2 2.8-1.2 4.3c-6.7.7-15.3-7.9-14.6-14.6Z"/></svg>;
+  if (type === 'pin') return <svg viewBox="0 0 24 24"><path d="M12 21.5s7-6.5 7-12.1a7 7 0 1 0-14 0c0 5.6 7 12.1 7 12.1Z"/><circle cx="12" cy="9.4" r="2.45"/></svg>;
+  return <img src={asset('github.svg')} alt="" />;
+}
+
+const SectionTitle = ({ children }) => <h2 className="section-title">{children}</h2>;
+
+const Skill = ({ children }) => <span className="skill">{children}</span>;
+
+function TimelineItem({ className = '', logo, date, title, school, children }) {
+  return (
+    <article className={`timeline-item ${className}`}>
+      <div className="timeline-logo"><img src={asset(logo)} alt="" /></div>
+      <div className="timeline-line" />
+      <div className="timeline-copy">
+        <div className="date">{date}</div>
+        <h3>{title}</h3>
+        <div className="institution">{school}</div>
+        <p className="description">{children}</p>
+      </div>
+    </article>
+  );
+}
+
+function Experience({ brand, date, title, team, children, bodyClassName = '' }) {
+  return (
+    <article className={`experience ${brand.toLowerCase()}`}>
+      <div className="experience-logo">
+        {brand === 'HSBC' ? <img src={asset('hsbc.svg')} alt="HSBC" /> : brand === 'Citi' ? <img src={asset('citi.png')} alt="Citi" /> : null}
+        {brand === 'UBS' && <img src={asset('ubs.svg')} alt="UBS" />}
+      </div>
+      <div className="experience-line" />
+      <div className="experience-copy">
+        <div className="date">{date}</div>
+        <h3>{title}</h3>
+        <div className="institution">{team}</div>
+        <div className={`description experience-body ${bodyClassName}`}>{children}</div>
+      </div>
+    </article>
+  );
+}
+
+export function CvComposition() {
+  return (
+    <div className="cv-page">
+      <header>
+        <section className="intro">
+          <h1><span>KUMAR</span> SHANTANU</h1>
+          <p>Quantitative analyst at HSBC, working on pricing, risk, and large-scale quantitative analytics systems. Previously worked on regulatory and credit risk modeling (IFRS 9, CECL, CCAR, risk-based capital) at UBS and Citibank. Passionate about derivatives markets, volatility, and computational finance, with a strong focus on statistically sound, high-performance systems. Strong in production-grade Python, hands-on C++ and Rust, and solid DevOps exposure including Docker, Linux virtual machines, and automation; actively preparing for the CFA Program.</p>
+        </section>
+        <aside className="contact-card" aria-label="Contact information">
+          <div><ContactIcon type="wifi" /><a href="https://www.kumarshantanu.com">www.kumarshantanu.com</a></div>
+          <div><ContactIcon type="mail" /><a href="mailto:kumarshan25@gmail.com">kumarshan25@gmail.com</a></div>
+          <div><ContactIcon type="phone" /><a href="tel:+48723075325">+48 723075325</a></div>
+          <div><ContactIcon type="pin" /><span>Krakow, Poland</span></div>
+          <div><ContactIcon type="github" /><a href="https://github.com/piper-of-dawn">github.com/piper-of-dawn</a></div>
+        </aside>
+      </header>
+
+      <div className="columns">
+        <section className="left-column">
+          <section className="skills-section">
+            <SectionTitle>Current Skill Stack</SectionTitle>
+            <h3 className="mini-title">Conceptual / Theoretical</h3>
+            <div className="skills"><Skill>Time Series Analysis</Skill></div>
+            <div className="skills"><Skill>Econometrics</Skill><Skill>Machine Learning</Skill></div>
+            <div className="skills"><Skill>Derivative Pricing</Skill></div>
+            <div className="skills"><Skill>Computational Finance</Skill></div>
+            <h3 className="mini-title implementation">Implementation</h3>
+            <div className="skills"><Skill>DevOps</Skill><Skill>Python</Skill></div>
+            <div className="skills"><Skill>Rust</Skill><Skill>Linux</Skill></div>
+          </section>
+
+          <section className="education-section">
+            <SectionTitle>Formal Education</SectionTitle>
+            <TimelineItem logo="igidr.png" date="June 2019 - June 2021" title="Masters of Science in Economics" school="IGIDR, Mumbai">
+              My majors is Macroeconomics and minors is in Econometrics. I published my Masters thesis on empirical analysis of changes in nighttime luminosity in India using geospatial data. I was also a member of Placement and Internship Cell, IGIDR.
+            </TimelineItem>
+            <TimelineItem logo="worldquant.png" date="Nov 2022 - Nov 2024" title="Masters of Science in Financial Engineering" school="WorldQuant University (Distance)">
+              I earned another Master&apos;s degree in Financial Engineering (along with a fulltime job at UBS), which has given me a deep understanding of computational finance and asset pricing. I also published my thesis on empirical analysis on volatility risk premium and skew in options markets.
+            </TimelineItem>
+            <TimelineItem className="bachelors" logo="delhi.png" date="June 2015 - June 2018" title="Bachelors in Economics" school="Kirorimal College, University of Delhi">
+              Along with my Bachelors Degree, I was a part of several co-curricular activities in my college including the Placement Cell, KMC.
+            </TimelineItem>
+          </section>
+
+          <section className="certifications-section">
+            <SectionTitle>Certifications</SectionTitle>
+            <TimelineItem className="certification" logo="Cfa-institute-logo.svg.png" date="June 2026" title="CFA L1 Passed" school="CFA Institute">
+              Developed working knowledge of fixed income, derivatives, alternative investments, and financial-statement analysis.
+            </TimelineItem>
+          </section>
+          <section className="eligibility-section">
+            <SectionTitle>Work Eligibility</SectionTitle>
+            <p>- Poland (as a holder of Blue Card and Work Permit (2 years already elapsed and hence can freely change employer))<br />- India (as a citizen)<br />- Open to opportunities in Europe, United States, Australia and India</p>
+          </section>
+        </section>
+
+        <section className="right-column">
+          <section className="experience-section">
+            <SectionTitle>Professional Experience</SectionTitle>
+            <Experience brand="HSBC" date="May 2025 - Present" title="Software Engineer (Contractor)" team={<>Counterparty Credit Risk Derivative Pricing, <strong className="company-name">HSBC</strong></>}>
+              <p>- Quantitative analyst working on pricing, risk, and analytics systems at a global investment bank.<br />- Build and maintain high-performance C++/Python pipelines for large-scale financial computations.<br />- Develop testing, validation, and automation frameworks for production models.</p>
+            </Experience>
+            <Experience brand="UBS" date="November 2022 - May 2025" title="Model Developer" team={<>Quantitative Risk Methodology, <strong className="company-name">UBS</strong></>}>
+              <p>Responsible for <strong>risk-based capital estimation</strong> for regulatory reporting. This involves estimating loss distributions of Illiquid Positions of UBS over 500k Monte Carlo scenario simulations. Earlier, I was working on developing and <strong>maintaining PD, LGD, and EAD forecasting models</strong> for IFRS-9 and CECL in UBS&apos;s US Mortgages portfolio. The role required advanced expertise in Python, model methodology, and cloud infrastructure.</p>
+            </Experience>
+            <Experience brand="Citi" date="June 2021 - October 2022" title="Model Validator" team={<>Model Risk Management, <strong className="company-name">Citi</strong></>}>
+              <p>Validated high-risk econometric Retail Loss Forecasting Models for CCAR reporting for Credit Cards portfolio of Citi. I was also involved automation of internal workflow tracking and management using Python.</p>
+            </Experience>
+            <Experience brand="Citi" date="June 2020" title="Model Validation Intern" team={<>Model Risk Management, <strong className="company-name">Citi</strong></>}>
+              <p>The project involved development and enhancement of data quality guidelines for improving the model validation framework at Citi. I was awarded a permanent offer at Citi in lieu of the contributions at this internship.</p>
+            </Experience>
+          </section>
+
+          <section className="proof-section">
+            <SectionTitle>Proof of Work</SectionTitle>
+            <h3 className="proof-heading">Open Source Contribution</h3>
+            <p>Built an open source Python library called compare-datasets which robustly tests two Python DataFrames for equality</p>
+            <p>Source Code: <a href="https://github.com/piper-of-dawn/compare_datasets">https://github.com/piper-of-dawn/compare_datasets</a><br />Documentation: <a href="https://www.compare-datasets.kumarshantanu.com/">https://www.compare-datasets.kumarshantanu.com/</a></p>
+            <h3 className="proof-heading">Papers / Publications</h3>
+            <p>Published a paper on Volatility Risk Premium and Skew in Options Markets.</p>
+            <p>Link: <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5111542">https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5111542</a></p>
+            <h3 className="proof-heading">Blog</h3>
+            <p>Link: <a href="https://www.kumarshantanu.com">https://www.kumarshantanu.com</a></p>
+          </section>
+        </section>
+      </div>
+    </div>
+  );
+}

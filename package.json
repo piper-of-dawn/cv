@@ -1,0 +1,24 @@
+{
+  "name": "kumar-shantanu-cv",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "remotion": "remotion studio src/remotion.jsx",
+    "generate:pdf": "npm run build && node scripts/generate-pdf.mjs && npm run build"
+  },
+  "dependencies": {
+    "@remotion/player": "^4.0.385",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.385"
+  },
+  "devDependencies": {
+    "@remotion/cli": "^4.0.385",
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.1.0"
+  }
+}
