@@ -18,8 +18,8 @@ body { overflow: auto; background: #ffffff; }
 a { color: #225980; text-decoration: none; }
 
 header { position: absolute; top: 80px; left: 120px; right: 125px; height: 290px; }
-.intro { width: 535px; }
-.intro h1 { margin: 0 0 10px; color: #242224; font-size: 58px; font-weight: 500; letter-spacing: 1.5px; line-height: 1; }
+.intro { width: 585px; }
+.intro h1 { margin: 0 0 10px; color: #242224; font-size: 65px; font-weight: 500; letter-spacing: 1.5px; line-height: 1; }
 .intro h1 span { font-weight: 300; }
 .intro p { margin: 0; color: #5a595b; font-size: 18px; font-weight: 400; line-height: 25px; letter-spacing: .12px; text-align: justify; }
 .contact-card { position: absolute; top: 3px; right: 0; width: 338px; color: #47464a; background: transparent; font-family: 'Berkeley Mono', monospace; font-size: 14px; font-weight: 400; letter-spacing: .15px; font-size: 17px;}
@@ -65,7 +65,7 @@ header { position: absolute; top: 80px; left: 120px; right: 125px; height: 290px
 .certifications-section .timeline-line { display: none; }
 .certifications-section .timeline-copy { padding-left: 1px; }
 .certifications-section .timeline-copy p { margin-top: 12px; }
-.eligibility-section { position: relative; top: -48px; margin-top: -14px; margin-left: -14px; width: 470px; }
+.eligibility-section { position: relative; top: -28px; margin-top: -8px; margin-left: -14px; width: 470px; }
 .eligibility-section p { margin: 15px 0 0; color: #505053; font-size: 17px; line-height: 24px; }
 
 .experience-section { position: relative; }
