@@ -57,7 +57,7 @@ export function CvComposition() {
       <header>
         <section className="intro">
           <h1><span>KUMAR</span> SHANTANU</h1>
-          <p>Quantitative analyst at HSBC, working on pricing, risk, and large-scale quantitative analytics systems. Previously worked on regulatory and credit risk modeling (PD, LGD and EAD) for IFRS 9, CECL and CCAR usages at UBS and Citibank. Passionate about derivatives markets, volatility, and computational finance, with a strong focus on statistically sound, high-performance systems. Strong in production-grade Python, hands-on C++ and Rust, and solid DevOps exposure including Docker, Linux virtual machines, and automation.</p>
+          <p>I am a quantitative analyst on contract at HSBC, where I maintain high-performance systems for derivatives pricing and counterparty credit risk. At UBS, I worked on regulatory risk and econometric models. At Citi, I validated retail credit card loss models. I am deeply interested in factor-based asset allocation, portfolio management, and computational finance. My core skills are applied statistics, econometrics, and fixed-income and derivatives pricing. I use Python in production and work with C++, Rust, Docker, Linux machines, and automation. I have a Master of Science in Economics and a second master&apos;s degree in Financial Engineering. I am a Level II candidate in the CFA Program.</p>
         </section>
         <aside className="contact-card" aria-label="Contact information">
           <div><ContactIcon type="wifi" /><a href="https://www.kumarshantanu.com">www.kumarshantanu.com</a></div>
@@ -80,7 +80,7 @@ export function CvComposition() {
             <h3 className="mini-title implementation">Implementation</h3>
             <div className="skills"><Skill>DevOps</Skill><Skill>Advanced Python</Skill></div>
             <div className="skills"><Skill>Rust</Skill><Skill>Linux</Skill></div>
-            <div className="skills"><Skill>C++</Skill></div>
+            <div className="skills"><Skill>C++</Skill><Skill>LLM Engineering (LangGraph)</Skill></div>
           </section>
 
           <section className="education-section">
@@ -98,13 +98,13 @@ export function CvComposition() {
 
           <section className="certifications-section">
             <SectionTitle>Certifications</SectionTitle>
-            <TimelineItem className="certification" logo="Cfa-institute-logo.svg.png" date="June 2026" title="CFA L1 Passed" school="CFA Institute">
+            <TimelineItem className="certification" logo="Cfa-institute-logo.svg.png" date="June 2026 (Level I)" title={<>CFA Level II Candidate <span className="certification-result">(CFA Level I Passed)</span></>} school="CFA Institute">
               Developed working knowledge of fixed income, derivatives, alternative investments, and financial-statement analysis.
             </TimelineItem>
           </section>
           <section className="eligibility-section">
             <SectionTitle>Work Eligibility</SectionTitle>
-            <p>- Poland (as a holder of Blue Card and Work Permit (2 years already elapsed and hence can freely change employer))<br />- India (as a citizen)<br />- Open to opportunities in Europe, United States, Australia and India</p>
+            <p>- Poland (EU Blue Card holder, free to change employers)<br />- India (as a citizen)<br />- Open to opportunities in Europe, United States, Australia and India</p>
           </section>
         </section>
 
@@ -112,7 +112,7 @@ export function CvComposition() {
           <section className="experience-section">
             <SectionTitle>Professional Experience</SectionTitle>
             <Experience brand="HSBC" date="May 2025 - Present" title="Software Engineer (Contractor)" team={<>Counterparty Credit Risk Derivative Pricing, <strong className="company-name">HSBC</strong></>}>
-              <p>- Quantitative analyst working on pricing, risk, and analytics systems at a global investment bank.<br />- Build and maintain high-performance C++/Python pipelines for large-scale financial computations.<br />- Develop testing, validation, and automation frameworks for production models.</p>
+              <p>- Quantitative analyst working on pricing, risk, and analytics systems at a global investment bank (through contracting agency Quanteam UK).<br />- Build and maintain high-performance C++/Python pipelines for large-scale financial computations.<br />- Handle implementation of pricing and risk models and have been instrumental in building autonomous LLM-powered analytics agents with LangGraph.</p>
             </Experience>
             <Experience brand="UBS" date="November 2022 - May 2025" title="Model Developer" team={<>Quantitative Risk Methodology, <strong className="company-name">UBS</strong></>}>
               <p>Responsible for <strong>risk-based capital estimation</strong> for regulatory reporting. This involves estimating loss distributions of Illiquid Positions of UBS over 500k Monte Carlo scenario simulations. Earlier, I was working on developing and <strong>maintaining PD, LGD, and EAD forecasting models</strong> for IFRS-9 and CECL in UBS&apos;s US Mortgages portfolio. The role required advanced expertise in Python, model methodology, and cloud infrastructure.</p>
@@ -127,12 +127,12 @@ export function CvComposition() {
 
           <section className="proof-section">
             <SectionTitle>Proof of Work</SectionTitle>
-            <h3 className="proof-heading">Open Source Contribution</h3>
-            <p>Built an open source Python library called compare-datasets which robustly tests two Python DataFrames for equality</p>
-            <p>Source Code: <a href="https://github.com/piper-of-dawn/compare_datasets">https://github.com/piper-of-dawn/compare_datasets</a><br />Documentation: <a href="https://www.compare-datasets.kumarshantanu.com/">https://www.compare-datasets.kumarshantanu.com/</a></p>
             <h3 className="proof-heading">Papers / Publications</h3>
             <p>Published a paper on Volatility Risk Premium and Skew in Options Markets.</p>
             <p>Link: <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5111542">https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5111542</a></p>
+            <h3 className="proof-heading">Open Source Contribution</h3>
+            <p>Built an open source Python library called compare-datasets which robustly tests two Python DataFrames for equality</p>
+            <p>Source Code: <a href="https://github.com/piper-of-dawn/compare_datasets">https://github.com/piper-of-dawn/compare_datasets</a><br />Documentation: <a href="https://www.compare-datasets.kumarshantanu.com/">https://www.compare-datasets.kumarshantanu.com/</a></p>
             <h3 className="proof-heading">Blog</h3>
             <p>Link: <a href="https://www.kumarshantanu.com">https://www.kumarshantanu.com</a></p>
           </section>
