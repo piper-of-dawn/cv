@@ -99,8 +99,13 @@ header { position: absolute; top: 80px; left: 120px; right: 125px; height: 290px
   .print-document .cv-page { transform: scale(.5333333333); transform-origin: top left; }
 }
 
-@media (max-width: 640px) {
+@media screen and (max-width: 640px), screen and (max-height: 640px) and (pointer: coarse) {
   .viewer-shell { padding-bottom: 32px; }
-  .app-shell { width: calc(100vw - 32px); margin: 58px auto 0; }
+  .app-shell {
+    width: min(calc(100vw - 32px), calc((100vh - 92px) * 1489 / 2105));
+    width: min(calc(100vw - 32px), calc((100svh - 92px) * 1489 / 2105));
+    margin: 58px auto 0;
+  }
+  .cv-page { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
   .screen-download { top: 12px; right: 14px; }
 }
