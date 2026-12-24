@@ -22,7 +22,7 @@ header { position: absolute; top: 80px; left: 120px; right: 125px; height: 290px
 .intro h1 { margin: 0 0 10px; color: #242224; font-size: 65px; font-weight: 500; letter-spacing: 1.5px; line-height: 1; }
 .intro h1 span { font-weight: 300; }
 .intro .professional-subtitle { white-space: nowrap; margin: 0 0 12px; }
-.role-cv .contact-card, .role-cv .timeline-copy h3, .role-cv .role-detail { text-transform: uppercase; }
+.role-cv .timeline-copy h3, .role-cv .role-detail { text-transform: uppercase; }
 .intro p { contain: inline-size; margin: 0; color: #5a595b; font-size: 18px; font-weight: 400; line-height: 22px; letter-spacing: .12px; text-align: justify; }
 .contact-card { position: absolute; top: 3px; right: 0; width: 338px; color: #47464a; background: transparent; font-family: 'Berkeley Mono', monospace; font-size: 14px; font-weight: 400; letter-spacing: .15px; font-size: 17px;}
 .contact-card div { display: flex; align-items: center; min-height: 0; padding: 9px 0 6px; border-bottom: 2px dotted #cdcec4; }
@@ -93,10 +93,21 @@ header { position: absolute; top: 80px; left: 120px; right: 125px; height: 290px
 .proof-section p { margin: 0 0 15px; color: #505053; font-size: 17px; line-height: 24px; }
 .proof-section > .proof-heading:not(:first-of-type) { margin-top: 23px; padding-top: 18px; border-top: 2px dotted #cfd0c6; }
 
-.role-cv .experience { padding-left: 65px; }
-.role-cv .experience-logo, .role-cv .education-section .timeline-logo { left: 0; width: 48px; height: 32px; }
-.role-cv .experience .experience-logo img, .role-cv .education-section .timeline-logo img { width: 100%; height: 100%; object-fit: contain; transform: none; }
-.role-cv .experience-line, .role-cv .education-section .timeline-line { left: 24px; top: 46px; border-width: 1px; }
+.role-cv header { left: 106px; right: 106px; }
+.role-cv .intro { width: min(690px, 60%); }
+.role-cv .intro p { line-height: 25px; text-align: left; }
+.role-cv .columns { top: 370px; right: 106px; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 84px; }
+.role-cv .skills-section { padding-top: 0; }
+.role-cv .experience, .role-cv .timeline-item { padding-left: 84px; }
+.role-cv .experience-logo, .role-cv .timeline-item .timeline-logo { top: 0; left: 0; width: 68px; height: 48px; }
+.role-cv .experience .experience-logo img, .role-cv .timeline-logo img { width: var(--logo-width); height: auto; max-width: none; max-height: none; transform: none; }
+.role-cv .hsbc { --logo-width: 55px; }
+.role-cv .ubs { --logo-width: 80px; }
+.role-cv .citi { --logo-width: 72px; }
+.role-cv .education-section .timeline-item { --logo-width: 39px; }
+.role-cv .education-section .timeline-item.bachelors { --logo-width: 43px; }
+.role-cv .certifications-section { --logo-width: 76px; }
+.role-cv .experience-line, .role-cv .education-section .timeline-line { left: 34px; top: 54px; border-width: 1px; }
 .role-cv .experience:last-of-type .experience-line { display: block; }
 .employer-row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
 .employer-row h3 { font: 700 22px/28px 'Supreme', sans-serif; color: #242224; }
