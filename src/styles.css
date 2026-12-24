@@ -92,6 +92,21 @@ header { position: absolute; top: 80px; left: 120px; right: 125px; height: 290px
 .proof-section p { margin: 0 0 15px; color: #505053; font-size: 17px; line-height: 24px; }
 .proof-section > .proof-heading:not(:first-of-type) { margin-top: 23px; padding-top: 18px; border-top: 2px dotted #cfd0c6; }
 
+.role-cv .experience { padding-left: 65px; }
+.role-cv .experience-logo { width: 44px; height: 28px; }
+.role-cv .experience .experience-logo img { width: 40px; max-height: 27px; object-fit: contain; transform: none; }
+.role-cv .experience-line { left: 22px; top: 38px; border-width: 1px; }
+.role-cv .experience:last-of-type .experience-line { display: block; }
+.employer-row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+.employer-row h3 { font: 700 22px/28px 'Supreme', sans-serif; color: #242224; }
+.employer-row .date { margin: 0; font-size: 13px; white-space: nowrap; }
+.role-detail { font: 14px/21px 'Berkeley Mono', monospace; color: #505053; }
+.role-cv .experience-body { margin-top: 8px; }
+.role-cv .proof-section { margin-top: 40px; }
+.selected-work a { color: #302e2f; border-bottom: 1px dotted #777; }
+.selected-work > a { font: 700 18px/25px 'Supreme', sans-serif; }
+.selected-work p { margin: 4px 0 18px; }
+
 @media print {
   @page { size: A4; margin: 0; }
   html, body { width: auto; height: auto; margin: 0; overflow: visible; background: rgb(var(--cv-paper)); -webkit-print-color-adjust: exact; print-color-adjust: exact; }

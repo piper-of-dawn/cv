@@ -78,7 +78,7 @@ function TimelineItem({ className = '', logo, date, title, school, children }) {
   );
 }
 
-function Experience({ brand, date, title, team, children, bodyClassName = '' }) {
+function Experience({ compact, brand, date, title, team, children, bodyClassName = '' }) {
   return (
     <article className={`experience ${brand.toLowerCase()}`}>
       <div className="experience-logo">
@@ -87,9 +87,14 @@ function Experience({ brand, date, title, team, children, bodyClassName = '' }) 
       </div>
       <div className="experience-line" />
       <div className="experience-copy">
-        <div className="date">{date}</div>
-        <h3>{title}</h3>
-        <div className="institution">{team}</div>
+        {compact ? <>
+          <div className="employer-row"><h3>{brand}</h3><span className="date">{date}</span></div>
+          <div className="role-detail">{brand === 'HSBC' ? 'Software Engineer · Contractor via Quanteam UK' : `${title} · ${team}`}</div>
+        </> : <>
+          <div className="date">{date}</div>
+          <h3>{title}</h3>
+          <div className="institution">{team}, <strong className="company-name">{brand}</strong></div>
+        </>}
         <div className={`description experience-body ${bodyClassName}`}>{children}</div>
       </div>
     </article>
@@ -104,23 +109,28 @@ export function CvComposition({ role }) {
     <section className="work-column">
       <section className="experience-section">
         <SectionTitle>Professional Experience</SectionTitle>
-        <Experience brand="HSBC" date="May 2025 - Present" title="Software Engineer (Contractor)" team={<>Counterparty Credit Risk Derivative Pricing, <strong className="company-name">HSBC</strong></>}>
+        <Experience compact={role?.experienceFirst} brand="HSBC" date="May 2025 - Present" title="Software Engineer (Contractor)" team="Counterparty Credit Risk Derivative Pricing">
           <p>{experience?.hsbc ?? <>- Quantitative analyst working on pricing, risk, and analytics systems at a global investment bank (through contracting agency Quanteam UK).<br />- Build and maintain high-performance C++/Python pipelines for large-scale financial computations.<br />- Handle implementation of pricing and risk models and have been instrumental in building autonomous LLM-powered analytics agents with LangGraph.</>}</p>
         </Experience>
-        <Experience brand="UBS" date="November 2022 - May 2025" title="Model Developer" team={<>Quantitative Risk Methodology, <strong className="company-name">UBS</strong></>}>
+        <Experience compact={role?.experienceFirst} brand="UBS" date="November 2022 - May 2025" title="Model Developer" team="Quantitative Risk Methodology">
           <p>{experience?.ubs ?? <>Responsible for <strong>risk-based capital estimation</strong> for regulatory reporting. This involves estimating loss distributions of Illiquid Positions of UBS over 500k Monte Carlo scenario simulations. Earlier, I was working on developing and <strong>maintaining PD, LGD, and EAD forecasting models</strong> for IFRS-9 and CECL in UBS&apos;s US Mortgages portfolio. The role required advanced expertise in Python, model methodology, and cloud infrastructure.</>}</p>
         </Experience>
-        <Experience brand="Citi" date="June 2021 - October 2022" title="Model Validator" team={<>Model Risk Management, <strong className="company-name">Citi</strong></>}>
+        <Experience compact={role?.experienceFirst} brand="Citi" date="June 2021 - October 2022" title="Model Validator" team="Model Risk Management">
           <p>{experience?.citi ?? "Validated high-risk econometric Retail Loss Forecasting Models for CCAR reporting for Credit Cards portfolio of Citi. I was also involved automation of internal workflow tracking and management using Python."}</p>
         </Experience>
-        <Experience brand="Citi" date="June 2020" title="Model Validation Intern" team={<>Model Risk Management, <strong className="company-name">Citi</strong></>}>
+        <Experience compact={role?.experienceFirst} brand="Citi" date="June 2020" title="Model Validation Intern" team="Model Risk Management">
           <p>The project involved development and enhancement of data quality guidelines for improving the model validation framework at Citi. I was awarded a permanent offer at Citi in lieu of the contributions at this internship.</p>
         </Experience>
       </section>
 
       <section className="proof-section">
         <SectionTitle>Proof of Work</SectionTitle>
-        {(role?.proofOrder ?? Object.keys(proof)).map((item) => (
+        {role?.experienceFirst ? <div className="selected-work">
+          <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5111542">Volatility Risk Premium and Skew in Options Markets ↗</a>
+          <p>Research paper published on SSRN.</p>
+          <a href="https://github.com/piper-of-dawn/compare_datasets">compare-datasets ↗</a>
+          <p>Open-source Python library for testing DataFrame equality. <a href="https://www.compare-datasets.kumarshantanu.com/">Documentation ↗</a></p>
+        </div> : (role?.proofOrder ?? Object.keys(proof)).map((item) => (
           <React.Fragment key={item}>{proof[item]}</React.Fragment>
         ))}
       </section>
@@ -157,7 +167,7 @@ export function CvComposition({ role }) {
       </section>
       <section className="eligibility-section">
         <SectionTitle>Work Eligibility</SectionTitle>
-        <p>- Poland (EU Blue Card holder, free to change employers)<br />- India (as a citizen)<br />- Open to opportunities in Europe, United States, Australia and India</p>
+        <p>- Poland ({role?.polandEligibility ?? "EU Blue Card holder, free to change employers"})<br />- India (as a citizen)<br />- Open to opportunities in Europe, United States, Australia and India</p>
       </section>
     </section>
   );
