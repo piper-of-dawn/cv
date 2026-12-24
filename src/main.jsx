@@ -5,9 +5,12 @@ import { CvComposition, CV_HEIGHT, CV_WIDTH } from './CvComposition';
 import './styles.css';
 
 const roles = import.meta.glob('./roles/*.json', { eager: true, import: 'default' });
-const roleSlug = window.location.pathname.match(/^\/roles\/([a-z0-9-]+)\/?$/)?.[1];
-const role = roles[`./roles/${roleSlug}.json`];
-const pdfPath = role ? `/roles/${roleSlug}/Kumar-Shantanu-CV.pdf` : './Kumar-Shantanu-CV.pdf';
+const pathname = window.location.pathname.replace(/\/$/, '');
+const roleSlug = pathname.match(/^\/roles\/([a-z0-9-]+)$/)?.[1];
+const [roleFile, role] = Object.entries(roles).find(([file, variant]) =>
+  file === `./roles/${roleSlug}.json` || (variant.tag && pathname === `/${variant.tag}`)
+) ?? [];
+const pdfPath = role ? `/roles/${roleFile.slice('./roles/'.length, -'.json'.length)}/Kumar-Shantanu-CV.pdf` : './Kumar-Shantanu-CV.pdf';
 
 if (role) document.title = `Kumar Shantanu — ${role.title} | ${role.company}`;
 

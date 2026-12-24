@@ -25,7 +25,7 @@ npm run generate:pdf
 
 ## Role-specific CVs
 
-Paste a job description or LinkedIn URL into Codex using the `$tailor-cv` skill. Each role uses a separate JSON file under `src/roles/`. The filename becomes the URL slug and the CV uses the site's shared layout. The [Barclays variant](src/roles/barclays-quantitative-developer-linear-rates-4503142896.json) shows the format.
+Paste a job description or LinkedIn URL into Codex using the `$tailor-cv` skill. Each role uses a separate JSON file under `src/roles/`. The filename becomes the URL slug and the CV uses the site's shared layout. An optional unique `tag` adds a short link at `https://cv.kumarshantanu.com/<tag>`. The [Barclays variant](src/roles/barclays-quantitative-developer-linear-rates-4503142896.json) shows the format.
 
 Build the site and generate the variant's A4 PDF with Chromium:
 

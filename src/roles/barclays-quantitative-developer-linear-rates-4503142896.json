@@ -1,6 +1,7 @@
 {
   "title": "Quantitative Developer – Linear Rates",
   "company": "Barclays",
+  "tag": "barclays-linear-rates",
   "intro": "I am a quantitative analyst on contract at HSBC, where I maintain high-performance C++ and Python pipelines for derivatives pricing and counterparty credit risk. I build and maintain tooling for large-scale financial computations and help implement pricing and risk models. My core skills are applied statistics, econometrics, and fixed-income and derivatives pricing. I am deeply interested in factor-based asset allocation, portfolio management, and computational finance. I hold master's degrees in Financial Engineering and Economics and am a Level II candidate in the CFA Program.",
   "skills": {
     "conceptual": [
