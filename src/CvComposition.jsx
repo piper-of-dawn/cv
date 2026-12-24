@@ -172,7 +172,7 @@ export function CvComposition({ role }) {
       <header>
         <section className="intro">
           <h1><span>KUMAR</span> SHANTANU</h1>
-          {role?.subtitle && <div className="mini-title professional-subtitle">{role.subtitle}</div>}
+          {role?.subtitle && <div className="professional-subtitle">{role.subtitle}</div>}
           <p>{role?.intro ?? "I am a quantitative analyst on contract at HSBC, where I maintain high-performance systems for derivatives pricing and counterparty credit risk. At UBS, I worked on regulatory risk and econometric models. At Citi, I validated retail credit card loss models. I am deeply interested in factor-based asset allocation, portfolio management, and computational finance. My core skills are applied statistics, econometrics, and fixed-income and derivatives pricing. I use Python in production and work with C++, Rust, Docker, Linux machines, and automation. I have a Master of Science in Economics and a second master's degree in Financial Engineering. I am a Level II candidate in the CFA Program."}</p>
         </section>
         <aside className="contact-card" aria-label="Contact information">
