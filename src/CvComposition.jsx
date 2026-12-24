@@ -50,7 +50,7 @@ const proof = {
   ),
   'open-source': (
     <>
-      <h3 className="proof-heading open-source-heading">Open Source Contribution</h3>
+      <h3 className="proof-heading">Open Source Contribution</h3>
       <p>Built an open source Python library called compare-datasets which robustly tests two Python DataFrames for equality</p>
       <p>Source Code: <a href="https://github.com/piper-of-dawn/compare_datasets">https://github.com/piper-of-dawn/compare_datasets</a><br />Documentation: <a href="https://www.compare-datasets.kumarshantanu.com/">https://www.compare-datasets.kumarshantanu.com/</a></p>
     </>

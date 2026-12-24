@@ -131,7 +131,6 @@ header { position: absolute; top: 80px; left: 120px; right: 125px; height: 290px
 .role-cv .proof-section .section-title { margin-bottom: 22px; }
 .role-cv .proof-section .proof-heading { margin: 0 0 6px; padding: 0; border: 0; font: 400 14px/20px 'Berkeley Mono', monospace; }
 .role-cv .proof-section .proof-heading:not(:first-of-type) { margin-top: 24px; padding-top: 18px; border-top: 1px dotted #cfd0c6; }
-.role-cv .proof-section .open-source-heading { text-decoration: underline; text-underline-offset: 3px; }
 .role-cv .proof-section p { margin: 4px 0; }
 .role-cv .proof-section a { color: #302e2f; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 .role-cv .proof-section a::after {
