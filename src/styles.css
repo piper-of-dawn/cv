@@ -51,7 +51,7 @@ header { position: absolute; top: 80px; left: 120px; right: 125px; height: 290px
 .timeline-logo img { display: block; max-width: 100%; max-height: 100%; object-fit: contain; }
 .timeline-line { position: absolute; top: 72px; bottom: 0; left: 21px; border-left: 2px dotted #d2d3cf; }
 .timeline-copy .date, .experience-copy .date { margin-bottom: 13px; color: #242224; font-family: 'Berkeley Mono', monospace; font-size: 14px; font-weight: 400; letter-spacing: normal; line-height: 18px; text-transform: uppercase; }
-.timeline-copy h3, .experience-copy h3, .professional-subtitle { margin: 0 0 5px; color: #3f3d41; font-family: 'Berkeley Mono', monospace; font-size: 17px; font-weight: 400; line-height: 20px; }
+.timeline-copy h3, .experience-copy h3, .professional-subtitle, .role-cv .timeline-copy .date, .role-cv .experience-copy .date { margin: 0 0 5px; color: #3f3d41; font-family: 'Berkeley Mono', monospace; font-size: 17px; font-weight: 400; line-height: 20px; }
 .institution { color: #242224; font-family: 'Berkeley Mono', monospace; font-size: 16px; font-weight: 700; line-height: 20px; text-transform: uppercase; }
 .description { color: #505053; font-family: 'Supreme', sans-serif; font-size: 17px; font-weight: 400; line-height: 24px; text-align: left; }
 .timeline-copy .description { margin: 13px 0 0; }
@@ -123,7 +123,7 @@ header { position: absolute; top: 80px; left: 120px; right: 125px; height: 290px
 .role-cv .experience:last-of-type .experience-line { display: block; }
 .employer-row { display: flex; justify-content: space-between; align-items: start; gap: 12px; }
 .employer-row h3 { margin: 0 0 4px; font: 700 24px/26px 'Supreme', sans-serif; color: #242224; }
-.employer-row .date { margin: 0; font-size: 13px; line-height: 20px; white-space: nowrap; }
+.role-cv .employer-row .date { margin: 0; white-space: nowrap; }
 .role-detail { font: 14px/21px 'Berkeley Mono', monospace; color: #505053; }
 .role-cv .experience-body, .role-cv .proof-section p { font-size: 18px; line-height: 26px; }
 .role-cv .experience-body { margin-top: 8px; }
