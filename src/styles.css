@@ -95,8 +95,9 @@ header { position: absolute; top: 80px; left: 120px; right: 125px; height: 290px
 
 .role-cv header { left: 106px; right: 106px; }
 .role-cv .intro { width: min(690px, 60%); }
-.role-cv .intro p { line-height: 25px; text-align: left; }
-.role-cv .columns { top: 400px; right: 106px; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 80px; align-items: start; }
+.role-cv .intro p { line-height: 25px; }
+.role-cv .description, .role-cv .proof-section p:not(:has(a)) { text-align: justify; hyphens: auto; }
+.role-cv .columns { top: 400px; right: 106px; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 112px; align-items: start; }
 .role-cv .section-title { font-size: 18px; }
 .role-cv .skills-section { padding-top: 0; }
 .role-cv .skill { padding: 8px 11px 7px; font-size: 14px; }
@@ -124,8 +125,8 @@ header { position: absolute; top: 80px; left: 120px; right: 125px; height: 290px
 .role-cv .experience-body { margin-top: 8px; }
 .role-cv .proof-section { margin-top: 46px; }
 .role-cv .proof-section .section-title { margin-bottom: 22px; }
-.role-cv .proof-section .proof-heading { margin: 0 0 6px; padding: 0; border: 0; font: 400 16px/22px 'Berkeley Mono', monospace; }
-.role-cv .proof-section .proof-heading:not(:first-of-type) { margin-top: 22px; padding-top: 16px; border-top: 1px solid #d2d3cf; }
+.role-cv .proof-section .proof-heading { margin: 0 0 6px; padding: 0; border: 0; font: 400 14px/20px 'Berkeley Mono', monospace; }
+.role-cv .proof-section .proof-heading:not(:first-of-type) { margin-top: 22px; padding-top: 16px; border-top: 1px dotted #cfd0c6; }
 .role-cv .proof-section .open-source-heading { text-decoration: underline; text-underline-offset: 3px; }
 .role-cv .proof-section p { margin: 4px 0; }
 .role-cv .proof-section a { color: #302e2f; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }

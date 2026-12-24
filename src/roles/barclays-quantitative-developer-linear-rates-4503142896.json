@@ -23,5 +23,5 @@
     "ubs": "Estimated loss distributions for illiquid positions across 500,000 Monte Carlo scenarios for regulatory capital reporting. Earlier, developed and maintained PD, LGD, and EAD forecasting models for IFRS 9 and CECL in the US mortgage portfolio. Used Python and cloud infrastructure.",
     "citi": "Validated high-risk econometric loss forecasting models for the credit card portfolio's CCAR reporting. Contributed to automating internal workflow tracking in Python."
   },
-  "proofOrder": ["open-source", "paper", "blog"]
+  "proofOrder": ["paper", "open-source", "blog"]
 }
