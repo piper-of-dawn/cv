@@ -4,17 +4,25 @@ import { Player } from '@remotion/player';
 import { CvComposition, CV_HEIGHT, CV_WIDTH } from './CvComposition';
 import './styles.css';
 
+const roles = import.meta.glob('./roles/*.json', { eager: true, import: 'default' });
+const roleSlug = window.location.pathname.match(/^\/roles\/([a-z0-9-]+)\/?$/)?.[1];
+const role = roles[`./roles/${roleSlug}.json`];
+const pdfPath = role ? `/roles/${roleSlug}/Kumar-Shantanu-CV.pdf` : './Kumar-Shantanu-CV.pdf';
+
+if (role) document.title = `Kumar Shantanu — ${role.title} | ${role.company}`;
+
 const root = createRoot(document.getElementById('root'));
 
 root.render(
   <>
     <main className="viewer-shell">
-      <a className="screen-download" href="./Kumar-Shantanu-CV.pdf" download>
+      <a className="screen-download" href={pdfPath} download>
         <span aria-hidden="true">↓</span> Download as PDF
       </a>
       <div className="app-shell">
         <Player
           component={CvComposition}
+          inputProps={{ role }}
           compositionWidth={CV_WIDTH}
           compositionHeight={CV_HEIGHT}
           durationInFrames={1}
@@ -28,7 +36,7 @@ root.render(
       </div>
     </main>
     <section className="print-document" aria-hidden="true">
-      <CvComposition />
+      <CvComposition role={role} />
     </section>
   </>
 );

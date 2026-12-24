@@ -1,0 +1,23 @@
+{
+  "title": "Quantitative Developer – Linear Rates",
+  "company": "Barclays",
+  "intro": "I am a quantitative analyst on contract at HSBC, where I maintain high-performance C++ and Python pipelines for derivatives pricing and counterparty credit risk. I build and maintain tooling for large-scale financial computations and help implement pricing and risk models. My core skills are applied statistics, econometrics, and fixed-income and derivatives pricing. I am deeply interested in factor-based asset allocation, portfolio management, and computational finance. I hold master's degrees in Financial Engineering and Economics and am a Level II candidate in the CFA Program.",
+  "skills": {
+    "conceptual": [
+      ["Fixed Income Pricing", "Derivative Pricing"],
+      ["Computational Finance", "Applied Statistics"],
+      ["Econometrics"]
+    ],
+    "implementation": [
+      ["C++", "Advanced Python"],
+      ["Linux", "Docker", "Automation"],
+      ["DevOps", "Rust"]
+    ]
+  },
+  "experience": {
+    "hsbc": "Build and maintain high-performance C++ and Python pipelines for large-scale derivatives pricing and counterparty credit risk computations. Help implement pricing and risk models for a global investment bank through contracting agency Quanteam UK.",
+    "ubs": "Estimated loss distributions for illiquid positions across 500,000 Monte Carlo scenarios for regulatory capital reporting. Earlier, developed and maintained PD, LGD, and EAD forecasting models for IFRS 9 and CECL in the US mortgage portfolio. Used Python and cloud infrastructure.",
+    "citi": "Validated high-risk econometric loss forecasting models for the credit card portfolio's CCAR reporting. Contributed to automating internal workflow tracking in Python."
+  },
+  "proofOrder": ["open-source", "paper", "blog"]
+}

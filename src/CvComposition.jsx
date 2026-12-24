@@ -18,6 +18,51 @@ const SectionTitle = ({ children }) => <h2 className="section-title">{children}<
 
 const Skill = ({ children }) => <span className="skill">{children}</span>;
 
+function SkillRows({ rows }) {
+  return rows.map((row) => (
+    <div className="skills" key={row[0]}>
+      {row.map((skill) => <Skill key={skill}>{skill}</Skill>)}
+    </div>
+  ));
+}
+
+const defaultSkills = {
+  conceptual: [
+    ['Applied Statistics'],
+    ['Econometrics', 'Computational Finance'],
+    ['Fixed Income Pricing'],
+    ['Derivative Pricing']
+  ],
+  implementation: [
+    ['DevOps', 'Advanced Python'],
+    ['Rust', 'Linux'],
+    ['C++', 'LLM Engineering (LangGraph)']
+  ]
+};
+
+const proof = {
+  paper: (
+    <>
+      <h3 className="proof-heading">Papers / Publications</h3>
+      <p>Published a paper on Volatility Risk Premium and Skew in Options Markets.</p>
+      <p>Link: <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5111542">https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5111542</a></p>
+    </>
+  ),
+  'open-source': (
+    <>
+      <h3 className="proof-heading">Open Source Contribution</h3>
+      <p>Built an open source Python library called compare-datasets which robustly tests two Python DataFrames for equality</p>
+      <p>Source Code: <a href="https://github.com/piper-of-dawn/compare_datasets">https://github.com/piper-of-dawn/compare_datasets</a><br />Documentation: <a href="https://www.compare-datasets.kumarshantanu.com/">https://www.compare-datasets.kumarshantanu.com/</a></p>
+    </>
+  ),
+  blog: (
+    <>
+      <h3 className="proof-heading">Blog</h3>
+      <p>Link: <a href="https://www.kumarshantanu.com">https://www.kumarshantanu.com</a></p>
+    </>
+  )
+};
+
 function TimelineItem({ className = '', logo, date, title, school, children }) {
   return (
     <article className={`timeline-item ${className}`}>
@@ -51,13 +96,16 @@ function Experience({ brand, date, title, team, children, bodyClassName = '' }) 
   );
 }
 
-export function CvComposition() {
+export function CvComposition({ role }) {
+  const skills = role?.skills ?? defaultSkills;
+  const experience = role?.experience;
+
   return (
     <div className="cv-page">
       <header>
         <section className="intro">
           <h1><span>KUMAR</span> SHANTANU</h1>
-          <p>I am a quantitative analyst on contract at HSBC, where I maintain high-performance systems for derivatives pricing and counterparty credit risk. At UBS, I worked on regulatory risk and econometric models. At Citi, I validated retail credit card loss models. I am deeply interested in factor-based asset allocation, portfolio management, and computational finance. My core skills are applied statistics, econometrics, and fixed-income and derivatives pricing. I use Python in production and work with C++, Rust, Docker, Linux machines, and automation. I have a Master of Science in Economics and a second master&apos;s degree in Financial Engineering. I am a Level II candidate in the CFA Program.</p>
+          <p>{role?.intro ?? "I am a quantitative analyst on contract at HSBC, where I maintain high-performance systems for derivatives pricing and counterparty credit risk. At UBS, I worked on regulatory risk and econometric models. At Citi, I validated retail credit card loss models. I am deeply interested in factor-based asset allocation, portfolio management, and computational finance. My core skills are applied statistics, econometrics, and fixed-income and derivatives pricing. I use Python in production and work with C++, Rust, Docker, Linux machines, and automation. I have a Master of Science in Economics and a second master's degree in Financial Engineering. I am a Level II candidate in the CFA Program."}</p>
         </section>
         <aside className="contact-card" aria-label="Contact information">
           <div><ContactIcon type="wifi" /><a href="https://www.kumarshantanu.com">www.kumarshantanu.com</a></div>
@@ -73,14 +121,9 @@ export function CvComposition() {
           <section className="skills-section">
             <SectionTitle>Current Skill Stack</SectionTitle>
             <h3 className="mini-title">Conceptual / Theoretical</h3>
-            <div className="skills"><Skill>Applied Statistics</Skill></div>
-            <div className="skills"><Skill>Econometrics</Skill><Skill>Computational Finance</Skill></div>
-            <div className="skills"><Skill>Fixed Income Pricing</Skill></div>
-            <div className="skills"><Skill>Derivative Pricing</Skill></div>
+            <SkillRows rows={skills.conceptual} />
             <h3 className="mini-title implementation">Implementation</h3>
-            <div className="skills"><Skill>DevOps</Skill><Skill>Advanced Python</Skill></div>
-            <div className="skills"><Skill>Rust</Skill><Skill>Linux</Skill></div>
-            <div className="skills"><Skill>C++</Skill><Skill>LLM Engineering (LangGraph)</Skill></div>
+            <SkillRows rows={skills.implementation} />
           </section>
 
           <section className="education-section">
@@ -112,13 +155,13 @@ export function CvComposition() {
           <section className="experience-section">
             <SectionTitle>Professional Experience</SectionTitle>
             <Experience brand="HSBC" date="May 2025 - Present" title="Software Engineer (Contractor)" team={<>Counterparty Credit Risk Derivative Pricing, <strong className="company-name">HSBC</strong></>}>
-              <p>- Quantitative analyst working on pricing, risk, and analytics systems at a global investment bank (through contracting agency Quanteam UK).<br />- Build and maintain high-performance C++/Python pipelines for large-scale financial computations.<br />- Handle implementation of pricing and risk models and have been instrumental in building autonomous LLM-powered analytics agents with LangGraph.</p>
+              <p>{experience?.hsbc ?? <>- Quantitative analyst working on pricing, risk, and analytics systems at a global investment bank (through contracting agency Quanteam UK).<br />- Build and maintain high-performance C++/Python pipelines for large-scale financial computations.<br />- Handle implementation of pricing and risk models and have been instrumental in building autonomous LLM-powered analytics agents with LangGraph.</>}</p>
             </Experience>
             <Experience brand="UBS" date="November 2022 - May 2025" title="Model Developer" team={<>Quantitative Risk Methodology, <strong className="company-name">UBS</strong></>}>
-              <p>Responsible for <strong>risk-based capital estimation</strong> for regulatory reporting. This involves estimating loss distributions of Illiquid Positions of UBS over 500k Monte Carlo scenario simulations. Earlier, I was working on developing and <strong>maintaining PD, LGD, and EAD forecasting models</strong> for IFRS-9 and CECL in UBS&apos;s US Mortgages portfolio. The role required advanced expertise in Python, model methodology, and cloud infrastructure.</p>
+              <p>{experience?.ubs ?? <>Responsible for <strong>risk-based capital estimation</strong> for regulatory reporting. This involves estimating loss distributions of Illiquid Positions of UBS over 500k Monte Carlo scenario simulations. Earlier, I was working on developing and <strong>maintaining PD, LGD, and EAD forecasting models</strong> for IFRS-9 and CECL in UBS&apos;s US Mortgages portfolio. The role required advanced expertise in Python, model methodology, and cloud infrastructure.</>}</p>
             </Experience>
             <Experience brand="Citi" date="June 2021 - October 2022" title="Model Validator" team={<>Model Risk Management, <strong className="company-name">Citi</strong></>}>
-              <p>Validated high-risk econometric Retail Loss Forecasting Models for CCAR reporting for Credit Cards portfolio of Citi. I was also involved automation of internal workflow tracking and management using Python.</p>
+              <p>{experience?.citi ?? "Validated high-risk econometric Retail Loss Forecasting Models for CCAR reporting for Credit Cards portfolio of Citi. I was also involved automation of internal workflow tracking and management using Python."}</p>
             </Experience>
             <Experience brand="Citi" date="June 2020" title="Model Validation Intern" team={<>Model Risk Management, <strong className="company-name">Citi</strong></>}>
               <p>The project involved development and enhancement of data quality guidelines for improving the model validation framework at Citi. I was awarded a permanent offer at Citi in lieu of the contributions at this internship.</p>
@@ -127,14 +170,9 @@ export function CvComposition() {
 
           <section className="proof-section">
             <SectionTitle>Proof of Work</SectionTitle>
-            <h3 className="proof-heading">Papers / Publications</h3>
-            <p>Published a paper on Volatility Risk Premium and Skew in Options Markets.</p>
-            <p>Link: <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5111542">https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5111542</a></p>
-            <h3 className="proof-heading">Open Source Contribution</h3>
-            <p>Built an open source Python library called compare-datasets which robustly tests two Python DataFrames for equality</p>
-            <p>Source Code: <a href="https://github.com/piper-of-dawn/compare_datasets">https://github.com/piper-of-dawn/compare_datasets</a><br />Documentation: <a href="https://www.compare-datasets.kumarshantanu.com/">https://www.compare-datasets.kumarshantanu.com/</a></p>
-            <h3 className="proof-heading">Blog</h3>
-            <p>Link: <a href="https://www.kumarshantanu.com">https://www.kumarshantanu.com</a></p>
+            {(role?.proofOrder ?? Object.keys(proof)).map((item) => (
+              <React.Fragment key={item}>{proof[item]}</React.Fragment>
+            ))}
           </section>
         </section>
       </div>
