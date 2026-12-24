@@ -89,7 +89,7 @@ function Experience({ compact, brand, date, title, team, children, bodyClassName
       <div className="experience-copy">
         {compact ? <>
           <div className="employer-row"><h3>{brand}</h3><span className="date">{date}</span></div>
-          <div className="role-detail">{brand === 'HSBC' ? 'Software Engineer · Contractor via Quanteam UK' : `${title} · ${team}`}</div>
+          <div className="role-detail">{title} · {team}</div>
         </> : <>
           <div className="date">{date}</div>
           <h3>{title}</h3>
@@ -125,12 +125,7 @@ export function CvComposition({ role }) {
 
       <section className="proof-section">
         <SectionTitle>Proof of Work</SectionTitle>
-        {role?.experienceFirst ? <div className="selected-work">
-          <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5111542">Volatility Risk Premium and Skew in Options Markets ↗</a>
-          <p>Research paper published on SSRN.</p>
-          <a href="https://github.com/piper-of-dawn/compare_datasets">compare-datasets ↗</a>
-          <p>Open-source Python library for testing DataFrame equality. <a href="https://www.compare-datasets.kumarshantanu.com/">Documentation ↗</a></p>
-        </div> : (role?.proofOrder ?? Object.keys(proof)).map((item) => (
+        {(role?.proofOrder ?? Object.keys(proof)).map((item) => (
           <React.Fragment key={item}>{proof[item]}</React.Fragment>
         ))}
       </section>

@@ -103,9 +103,9 @@ header { position: absolute; top: 80px; left: 120px; right: 125px; height: 290px
 .role-detail { font: 14px/21px 'Berkeley Mono', monospace; color: #505053; }
 .role-cv .experience-body { margin-top: 8px; }
 .role-cv .proof-section { margin-top: 40px; }
-.selected-work a { color: #302e2f; border-bottom: 1px dotted #777; }
-.selected-work > a { font: 700 18px/25px 'Supreme', sans-serif; }
-.selected-work p { margin: 4px 0 18px; }
+.role-cv .proof-section .proof-heading { margin: 18px 0 4px; padding: 0; border: 0; font: 700 18px/25px 'Supreme', sans-serif; text-transform: none; }
+.role-cv .proof-section p { margin: 4px 0; }
+.role-cv .proof-section a { color: #302e2f; border-bottom: 1px dotted #777; }
 
 @media print {
   @page { size: A4; margin: 0; }
