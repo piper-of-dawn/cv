@@ -1,8 +1,10 @@
 {
   "title": "Quantitative Developer – Linear Rates",
   "company": "Barclays",
+  "subtitle": "Senior Quantitative Developer and CFA Level 2 Candidate",
+  "experienceFirst": true,
   "tag": "barclays-linear-rates",
-  "intro": "I am a quantitative analyst on contract at HSBC, where I maintain high-performance C++ and Python pipelines for derivatives pricing and counterparty credit risk. I build and maintain tooling for large-scale financial computations and help implement pricing and risk models. My core skills are applied statistics, econometrics, and fixed-income and derivatives pricing. I am deeply interested in factor-based asset allocation, portfolio management, and computational finance. I hold master's degrees in Financial Engineering and Economics and am a Level II candidate in the CFA Program.",
+  "intro": "I am a quantitative analyst on contract at HSBC, where I maintain high-performance C++ and Python pipelines for derivatives valuation and counterparty credit risk. I build tools that trace changes in pricing results to individual trades. My core skills are applied statistics, econometrics, and fixed-income and derivatives pricing. I am deeply interested in factor-based asset allocation, portfolio management, and computational finance.",
   "skills": {
     "conceptual": [
       ["Fixed Income Pricing", "Derivative Pricing"],
@@ -16,7 +18,7 @@
     ]
   },
   "experience": {
-    "hsbc": "Build and maintain high-performance C++ and Python pipelines for large-scale derivatives pricing and counterparty credit risk computations. Help implement pricing and risk models for a global investment bank through contracting agency Quanteam UK.",
+    "hsbc": "Through Quanteam UK, developed Linux regression tools to compare pricing across releases and check credit valuation adjustment (CVA) against production baselines. Built trade-level checks to pinpoint valuation differences. Explored incremental pricing in an event-driven prototype using Apache Beam, Pub/Sub and Dataflow.",
     "ubs": "Estimated loss distributions for illiquid positions across 500,000 Monte Carlo scenarios for regulatory capital reporting. Earlier, developed and maintained PD, LGD, and EAD forecasting models for IFRS 9 and CECL in the US mortgage portfolio. Used Python and cloud infrastructure.",
     "citi": "Validated high-risk econometric loss forecasting models for the credit card portfolio's CCAR reporting. Contributed to automating internal workflow tracking in Python."
   },

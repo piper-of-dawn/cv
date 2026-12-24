@@ -100,11 +100,74 @@ export function CvComposition({ role }) {
   const skills = role?.skills ?? defaultSkills;
   const experience = role?.experience;
 
+  const workColumn = (
+    <section className="work-column">
+      <section className="experience-section">
+        <SectionTitle>Professional Experience</SectionTitle>
+        <Experience brand="HSBC" date="May 2025 - Present" title="Software Engineer (Contractor)" team={<>Counterparty Credit Risk Derivative Pricing, <strong className="company-name">HSBC</strong></>}>
+          <p>{experience?.hsbc ?? <>- Quantitative analyst working on pricing, risk, and analytics systems at a global investment bank (through contracting agency Quanteam UK).<br />- Build and maintain high-performance C++/Python pipelines for large-scale financial computations.<br />- Handle implementation of pricing and risk models and have been instrumental in building autonomous LLM-powered analytics agents with LangGraph.</>}</p>
+        </Experience>
+        <Experience brand="UBS" date="November 2022 - May 2025" title="Model Developer" team={<>Quantitative Risk Methodology, <strong className="company-name">UBS</strong></>}>
+          <p>{experience?.ubs ?? <>Responsible for <strong>risk-based capital estimation</strong> for regulatory reporting. This involves estimating loss distributions of Illiquid Positions of UBS over 500k Monte Carlo scenario simulations. Earlier, I was working on developing and <strong>maintaining PD, LGD, and EAD forecasting models</strong> for IFRS-9 and CECL in UBS&apos;s US Mortgages portfolio. The role required advanced expertise in Python, model methodology, and cloud infrastructure.</>}</p>
+        </Experience>
+        <Experience brand="Citi" date="June 2021 - October 2022" title="Model Validator" team={<>Model Risk Management, <strong className="company-name">Citi</strong></>}>
+          <p>{experience?.citi ?? "Validated high-risk econometric Retail Loss Forecasting Models for CCAR reporting for Credit Cards portfolio of Citi. I was also involved automation of internal workflow tracking and management using Python."}</p>
+        </Experience>
+        <Experience brand="Citi" date="June 2020" title="Model Validation Intern" team={<>Model Risk Management, <strong className="company-name">Citi</strong></>}>
+          <p>The project involved development and enhancement of data quality guidelines for improving the model validation framework at Citi. I was awarded a permanent offer at Citi in lieu of the contributions at this internship.</p>
+        </Experience>
+      </section>
+
+      <section className="proof-section">
+        <SectionTitle>Proof of Work</SectionTitle>
+        {(role?.proofOrder ?? Object.keys(proof)).map((item) => (
+          <React.Fragment key={item}>{proof[item]}</React.Fragment>
+        ))}
+      </section>
+    </section>
+  );
+  const educationColumn = (
+    <section className="education-column">
+      <section className="skills-section">
+        <SectionTitle>Current Skill Stack</SectionTitle>
+        <h3 className="mini-title">Conceptual / Theoretical</h3>
+        <SkillRows rows={skills.conceptual} />
+        <h3 className="mini-title implementation">Implementation</h3>
+        <SkillRows rows={skills.implementation} />
+      </section>
+
+      <section className="education-section">
+        <SectionTitle>Formal Education</SectionTitle>
+        <TimelineItem logo="igidr.png" date="June 2019 - June 2021" title="Masters of Science in Economics" school="IGIDR, Mumbai">
+          My majors is Macroeconomics and minors is in Econometrics. I published my Masters thesis on empirical analysis of changes in nighttime luminosity in India using geospatial data. I was also a member of Placement and Internship Cell, IGIDR.
+        </TimelineItem>
+        <TimelineItem logo="worldquant.png" date="Nov 2022 - Nov 2024" title="Masters of Science in Financial Engineering" school="WorldQuant University (Distance)">
+          I earned another Master&apos;s degree in Financial Engineering (along with a fulltime job at UBS), which has given me a deep understanding of computational finance and asset pricing. I also published my thesis on empirical analysis on volatility risk premium and skew in options markets.
+        </TimelineItem>
+        <TimelineItem className="bachelors" logo="delhi.png" date="June 2015 - June 2018" title="Bachelors in Economics" school="Kirorimal College, University of Delhi">
+          Along with my Bachelors Degree, I was a part of several co-curricular activities in my college including the Placement Cell, KMC.
+        </TimelineItem>
+      </section>
+
+      <section className="certifications-section">
+        <SectionTitle>Certifications</SectionTitle>
+        <TimelineItem className="certification" logo="Cfa-institute-logo.svg.png" date="June 2026 (Level I)" title={<>CFA Level II Candidate <span className="certification-result">(CFA Level I Passed)</span></>} school="CFA Institute">
+          Developed working knowledge of fixed income, derivatives, alternative investments, and financial-statement analysis.
+        </TimelineItem>
+      </section>
+      <section className="eligibility-section">
+        <SectionTitle>Work Eligibility</SectionTitle>
+        <p>- Poland (EU Blue Card holder, free to change employers)<br />- India (as a citizen)<br />- Open to opportunities in Europe, United States, Australia and India</p>
+      </section>
+    </section>
+  );
+
   return (
-    <div className="cv-page">
+    <div className={role?.experienceFirst ? "cv-page role-cv" : "cv-page"}>
       <header>
         <section className="intro">
           <h1><span>KUMAR</span> SHANTANU</h1>
+          {role?.subtitle && <div className="professional-subtitle">{role.subtitle}</div>}
           <p>{role?.intro ?? "I am a quantitative analyst on contract at HSBC, where I maintain high-performance systems for derivatives pricing and counterparty credit risk. At UBS, I worked on regulatory risk and econometric models. At Citi, I validated retail credit card loss models. I am deeply interested in factor-based asset allocation, portfolio management, and computational finance. My core skills are applied statistics, econometrics, and fixed-income and derivatives pricing. I use Python in production and work with C++, Rust, Docker, Linux machines, and automation. I have a Master of Science in Economics and a second master's degree in Financial Engineering. I am a Level II candidate in the CFA Program."}</p>
         </section>
         <aside className="contact-card" aria-label="Contact information">
@@ -117,64 +180,7 @@ export function CvComposition({ role }) {
       </header>
 
       <div className="columns">
-        <section className="left-column">
-          <section className="skills-section">
-            <SectionTitle>Current Skill Stack</SectionTitle>
-            <h3 className="mini-title">Conceptual / Theoretical</h3>
-            <SkillRows rows={skills.conceptual} />
-            <h3 className="mini-title implementation">Implementation</h3>
-            <SkillRows rows={skills.implementation} />
-          </section>
-
-          <section className="education-section">
-            <SectionTitle>Formal Education</SectionTitle>
-            <TimelineItem logo="igidr.png" date="June 2019 - June 2021" title="Masters of Science in Economics" school="IGIDR, Mumbai">
-              My majors is Macroeconomics and minors is in Econometrics. I published my Masters thesis on empirical analysis of changes in nighttime luminosity in India using geospatial data. I was also a member of Placement and Internship Cell, IGIDR.
-            </TimelineItem>
-            <TimelineItem logo="worldquant.png" date="Nov 2022 - Nov 2024" title="Masters of Science in Financial Engineering" school="WorldQuant University (Distance)">
-              I earned another Master&apos;s degree in Financial Engineering (along with a fulltime job at UBS), which has given me a deep understanding of computational finance and asset pricing. I also published my thesis on empirical analysis on volatility risk premium and skew in options markets.
-            </TimelineItem>
-            <TimelineItem className="bachelors" logo="delhi.png" date="June 2015 - June 2018" title="Bachelors in Economics" school="Kirorimal College, University of Delhi">
-              Along with my Bachelors Degree, I was a part of several co-curricular activities in my college including the Placement Cell, KMC.
-            </TimelineItem>
-          </section>
-
-          <section className="certifications-section">
-            <SectionTitle>Certifications</SectionTitle>
-            <TimelineItem className="certification" logo="Cfa-institute-logo.svg.png" date="June 2026 (Level I)" title={<>CFA Level II Candidate <span className="certification-result">(CFA Level I Passed)</span></>} school="CFA Institute">
-              Developed working knowledge of fixed income, derivatives, alternative investments, and financial-statement analysis.
-            </TimelineItem>
-          </section>
-          <section className="eligibility-section">
-            <SectionTitle>Work Eligibility</SectionTitle>
-            <p>- Poland (EU Blue Card holder, free to change employers)<br />- India (as a citizen)<br />- Open to opportunities in Europe, United States, Australia and India</p>
-          </section>
-        </section>
-
-        <section className="right-column">
-          <section className="experience-section">
-            <SectionTitle>Professional Experience</SectionTitle>
-            <Experience brand="HSBC" date="May 2025 - Present" title="Software Engineer (Contractor)" team={<>Counterparty Credit Risk Derivative Pricing, <strong className="company-name">HSBC</strong></>}>
-              <p>{experience?.hsbc ?? <>- Quantitative analyst working on pricing, risk, and analytics systems at a global investment bank (through contracting agency Quanteam UK).<br />- Build and maintain high-performance C++/Python pipelines for large-scale financial computations.<br />- Handle implementation of pricing and risk models and have been instrumental in building autonomous LLM-powered analytics agents with LangGraph.</>}</p>
-            </Experience>
-            <Experience brand="UBS" date="November 2022 - May 2025" title="Model Developer" team={<>Quantitative Risk Methodology, <strong className="company-name">UBS</strong></>}>
-              <p>{experience?.ubs ?? <>Responsible for <strong>risk-based capital estimation</strong> for regulatory reporting. This involves estimating loss distributions of Illiquid Positions of UBS over 500k Monte Carlo scenario simulations. Earlier, I was working on developing and <strong>maintaining PD, LGD, and EAD forecasting models</strong> for IFRS-9 and CECL in UBS&apos;s US Mortgages portfolio. The role required advanced expertise in Python, model methodology, and cloud infrastructure.</>}</p>
-            </Experience>
-            <Experience brand="Citi" date="June 2021 - October 2022" title="Model Validator" team={<>Model Risk Management, <strong className="company-name">Citi</strong></>}>
-              <p>{experience?.citi ?? "Validated high-risk econometric Retail Loss Forecasting Models for CCAR reporting for Credit Cards portfolio of Citi. I was also involved automation of internal workflow tracking and management using Python."}</p>
-            </Experience>
-            <Experience brand="Citi" date="June 2020" title="Model Validation Intern" team={<>Model Risk Management, <strong className="company-name">Citi</strong></>}>
-              <p>The project involved development and enhancement of data quality guidelines for improving the model validation framework at Citi. I was awarded a permanent offer at Citi in lieu of the contributions at this internship.</p>
-            </Experience>
-          </section>
-
-          <section className="proof-section">
-            <SectionTitle>Proof of Work</SectionTitle>
-            {(role?.proofOrder ?? Object.keys(proof)).map((item) => (
-              <React.Fragment key={item}>{proof[item]}</React.Fragment>
-            ))}
-          </section>
-        </section>
+        {role?.experienceFirst ? <>{workColumn}{educationColumn}</> : <>{educationColumn}{workColumn}</>}
       </div>
     </div>
   );
