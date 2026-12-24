@@ -117,7 +117,14 @@ header { position: absolute; top: 80px; left: 120px; right: 125px; height: 290px
 .role-cv .proof-section { margin-top: 40px; }
 .role-cv .proof-section .proof-heading { margin: 18px 0 4px; padding: 0; border: 0; font: 700 18px/25px 'Supreme', sans-serif; text-transform: none; }
 .role-cv .proof-section p { margin: 4px 0; }
-.role-cv .proof-section a { color: #302e2f; border-bottom: 1px dotted #777; }
+.role-cv .proof-section a { color: #302e2f; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.role-cv .proof-section a::after {
+  content: "↗" / "";
+  display: inline-block;
+  margin-left: .3em;
+  font: .85em/1 'Berkeley Mono', monospace;
+  text-decoration: none;
+}
 
 @media print {
   @page { size: A4; margin: 0; }
