@@ -14,7 +14,8 @@ COPY scripts/tailor-cv-server.py /app/scripts/
 COPY deploy/tailor-cv/config.toml /opt/tailor-cv/config.toml
 COPY deploy/tailor-cv/SKILL.md /opt/tailor-cv/skill/SKILL.md
 COPY deploy/tailor-cv/entrypoint.sh /opt/tailor-cv/entrypoint.sh
-RUN install -d -m 700 -o node -g node /state /state/codex /state/codex/skills \
+RUN chmod 0444 /opt/tailor-cv/config.toml /opt/tailor-cv/skill/SKILL.md \
+    && install -d -m 700 -o node -g node /state /state/codex /state/codex/skills \
     && touch /state/.initialized \
     && chown node:node /state/.initialized
 

@@ -54,17 +54,16 @@ The service uses the host's Codex login and GitHub credentials. Check its status
 
 ## Deploy the CV API with Jenkins
 
-Use a Jenkins Pipeline job loaded from the repository's `Jenkinsfile`, on a Linux agent labeled `archmachine`. The agent needs access to the machine's Docker daemon, Docker Compose, Tailscale, Python 3, and curl. The Pipeline builds the image, deploys it with Compose, verifies a private A4 draft, and checks the public HTTPS route.
+Use the `tailor-cv-deploy` Jenkins Pipeline job loaded from `Jenkinsfile` on `deploy/tailor-cv`. The pipeline runs on the built-in executor on `archmachine`. It pulls `docker.io/piperofthedawn/tailor-cv` directly from Docker Hub, deploys it with Compose, verifies a private A4 draft, and checks the public HTTPS route. Pass `CV_IMAGE` with a Docker Hub digest to deploy a specific build.
 
 Configure these job credentials at folder or job scope where possible:
 
 | Credential ID | Jenkins kind | Value |
 | --- | --- | --- |
-| `cv-codex-auth-json` | Secret file | `auth.json` from a dedicated Codex login |
-| `cv-github-token` | Secret text | GitHub token with Contents write access to `piper-of-dawn/cv` |
+| `github-token` | Secret text | GitHub token with Contents write access to `piper-of-dawn/cv` |
 | `cv-api-token` | Secret text | Random bearer token of at least 32 characters |
 
-The named Docker volume `tailor-cv-state` stores credentials and keeps the Codex session across image updates. The pipeline seeds the Codex login on first deployment and retains the refreshed login on subsequent builds. It updates the GitHub and API tokens from the Jenkins credentials on each build.
+The named Docker volume `tailor-cv-state` stores credentials and keeps the Codex session across image updates. On first deployment, complete the one-time Codex sign-in shown in the Jenkins console. The pipeline retains that login across deployments and updates the GitHub and API tokens from Jenkins credentials on each build.
 
 The container publishes port `18764` only on the Docker host's loopback interface. The public route uses [Tailscale Funnel](https://tailscale.com/docs/features/tailscale-funnel) on HTTPS port `10000`. If the agent cannot configure Funnel, an authorized Tailscale operator can configure the loopback proxy on `archmachine`:
 

@@ -1,13 +1,14 @@
 name: tailor-cv
 services:
   cv:
-    image: ${CV_IMAGE:-tailor-cv:local}
-    build: .
+    image: ${CV_IMAGE:-docker.io/piperofthedawn/tailor-cv:archmachine}
     restart: unless-stopped
     init: true
     read_only: true
     cap_drop: [ALL]
-    security_opt: [no-new-privileges:true]
+    security_opt:
+      - no-new-privileges:true
+      - seccomp=${CV_SECCOMP_PROFILE:-./.cv-seccomp.json}
     environment:
       GIT_AUTHOR_NAME: ${CV_GIT_AUTHOR_NAME:-Kumar Shantanu}
       GIT_AUTHOR_EMAIL: ${CV_GIT_AUTHOR_EMAIL:-kumarshan25@gmail.comDD}

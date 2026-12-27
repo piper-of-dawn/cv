@@ -1,33 +1,38 @@
 pipeline {
-    agent { label 'archmachine' }
+    agent { label 'built-in' }
 
     options {
         disableConcurrentBuilds()
         timeout(time: 35, unit: 'MINUTES')
     }
 
+    parameters {
+        string(name: 'CV_IMAGE', defaultValue: 'docker.io/piperofthedawn/tailor-cv:archmachine', description: 'Docker Hub image tag or digest')
+    }
+
     stages {
-        stage('Build CV API image') {
+        stage('Pull CV API image from Docker Hub') {
             steps {
                 sh '''
                     set -eu
                     test "$(hostname -s)" = archmachine
                     docker compose config --quiet
-                    export CV_IMAGE="tailor-cv:$(git rev-parse --short=12 HEAD)"
-                    docker build --tag "$CV_IMAGE" .
+                    case "$CV_IMAGE" in
+                        docker.io/piperofthedawn/tailor-cv:archmachine|docker.io/piperofthedawn/tailor-cv@sha256:*) ;;
+                        *) printf '%s\\n' 'Choose the CV image from the configured Docker Hub repository'; exit 1 ;;
+                    esac
+                    docker pull "$CV_IMAGE"
                 '''
             }
         }
         stage('Deploy on archmachine') {
             steps {
                 withCredentials([
-                    file(credentialsId: 'cv-codex-auth-json', variable: 'CV_CODEX_AUTH_FILE'),
-                    string(credentialsId: 'cv-github-token', variable: 'CV_GITHUB_TOKEN'),
+                    string(credentialsId: 'github-token', variable: 'CV_GITHUB_TOKEN'),
                     string(credentialsId: 'cv-api-token', variable: 'CV_API_TOKEN')
                 ]) {
                     sh '''
                         set +x
-                        export CV_IMAGE="tailor-cv:$(git rev-parse --short=12 HEAD)"
                         sh deploy/tailor-cv/deploy.sh
                     '''
                 }

@@ -205,6 +205,7 @@ def generate(description, publish, codex_home, posting_id=None):
             directory, env=GIT_ENV)
         role = draft(checkout, description, codex_home)
         evidence_gaps = role.pop('evidence_gaps')
+        role['company'] = role['company'].strip() or 'Undisclosed employer'
         role['experience'] = {key: value for key, value in role['experience'].items() if value.strip()}
         suffix = posting_id or uuid.uuid4().hex[:8]
         slug = f"{role_slug(role['company'] + ' ' + role['title']) or 'role'}-{suffix}"
