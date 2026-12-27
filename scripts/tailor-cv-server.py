@@ -8,6 +8,7 @@ import logging
 import os
 import re
 import select
+import shutil
 import subprocess
 import tempfile
 import threading
@@ -220,9 +221,9 @@ def generate(description, publish, codex_home, posting_id=None):
         with (checkout / variant).open('w' if existing else 'x') as file:
             json.dump(role, file, ensure_ascii=False, indent=2)
             file.write('\n')
-        # Reuse the installed dependencies only when they were installed for this lockfile.
+        # Vite writes a temporary config in node_modules, so keep its work in the checkout.
         if (checkout / 'package-lock.json').read_bytes() == (ROOT / 'package-lock.json').read_bytes():
-            (checkout / 'node_modules').symlink_to(ROOT / 'node_modules', target_is_directory=True)
+            shutil.copytree(ROOT / 'node_modules', checkout / 'node_modules', symlinks=True)
         else:
             run(['npm', 'ci'], checkout)
         run(['npm', 'run', 'generate:pdf', '--', slug], checkout)
