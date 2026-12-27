@@ -1,0 +1,11 @@
+**
+!Dockerfile
+!package.json
+!package-lock.json
+!scripts/
+!scripts/tailor-cv-server.py
+!deploy/
+!deploy/tailor-cv/
+!deploy/tailor-cv/config.toml
+!deploy/tailor-cv/SKILL.md
+!deploy/tailor-cv/entrypoint.sh

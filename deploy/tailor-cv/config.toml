@@ -1,0 +1,15 @@
+default_permissions = "cv-copy"
+web_search = "disabled"
+
+[permissions.cv-copy.filesystem]
+":minimal" = "read"
+
+[permissions.cv-copy.filesystem.":workspace_roots"]
+"." = "read"
+
+[permissions.cv-copy.network]
+enabled = false
+
+[features]
+shell_tool = false
+defer_goal_tools = false
