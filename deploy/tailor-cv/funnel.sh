@@ -25,6 +25,13 @@ if [ "$route_state" != public ]; then
     tailscale funnel --bg --https="$port" "$target"
 fi
 
+tailscale funnel status --json | python3 -c '
+import json, sys
+config = json.load(sys.stdin)
+if not (config.get("AllowFunnel") or {}).get(sys.argv[1]):
+    sys.exit("Tailscale has not enabled public access on the CV endpoint")
+' "$dns_name:$port"
+
 base="https://$dns_name:$port"
 health=$(curl --fail --silent --show-error --retry 8 --retry-all-errors --retry-delay 3 --max-time 8 "$base/health")
 printf '%s' "$health" | python3 -c 'import json, sys; assert json.load(sys.stdin)["status"] == "ready"'
