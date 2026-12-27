@@ -7,7 +7,11 @@ pipeline {
     }
 
     parameters {
-        string(name: 'CV_IMAGE', defaultValue: 'docker.io/piperofthedawn/tailor-cv:archmachine', description: 'Docker Hub image tag or digest')
+        string(name: 'CV_IMAGE', defaultValue: 'docker.io/piperofthedawn/tailor-cv@sha256:7ec9b83d4b0d50a0b055a982192decd540e03f2a92eabc953b1b518cac230815', description: 'Docker Hub image tag or digest')
+    }
+
+    environment {
+        CV_IMAGE = "${params.CV_IMAGE ?: 'docker.io/piperofthedawn/tailor-cv:archmachine'}"
     }
 
     stages {
