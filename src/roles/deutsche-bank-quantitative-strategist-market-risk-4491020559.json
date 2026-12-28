@@ -1,0 +1,47 @@
+{
+  "company": "Deutsche Bank",
+  "title": "Quantitative Strategist – Market Risk",
+  "intro": "I am a quantitative analyst on contract at HSBC, where I implement pricing and risk models and build high-performance Python and C++ pipelines for derivatives pricing and counterparty credit risk. At UBS, I estimated loss distributions for illiquid positions using Monte Carlo simulations for regulatory capital reporting. At Citi, I validated econometric loss forecasting models. My core skills are applied statistics, econometrics, and fixed-income and derivatives pricing. I am deeply interested in factor-based asset allocation, portfolio management, and computational finance. I am a Level II candidate in the CFA Program.",
+  "skills": {
+    "conceptual": [
+      [
+        "Derivative Pricing",
+        "Fixed Income Pricing"
+      ],
+      [
+        "Computational Finance"
+      ],
+      [
+        "Applied Statistics",
+        "Econometrics"
+      ],
+      [
+        "Monte Carlo Simulation",
+        "Regulatory Capital"
+      ]
+    ],
+    "implementation": [
+      [
+        "Advanced Python",
+        "C++"
+      ],
+      [
+        "Linux",
+        "Docker",
+        "DevOps"
+      ],
+      [
+        "LLM Engineering (LangGraph)"
+      ],
+      [
+        "Rust"
+      ]
+    ]
+  },
+  "experience": {
+    "hsbc": "Build and maintain high-performance Python and C++ pipelines for large-scale derivatives pricing and counterparty credit risk calculations. Implement pricing and risk models and contribute to the development of autonomous LLM-powered analytics agents using LangGraph. Contracted through Quanteam UK.",
+    "ubs": "Estimated loss distributions for illiquid positions across 500,000 Monte Carlo scenarios to calculate risk-based capital for regulatory reporting. Previously developed and maintained PD, LGD and EAD forecasting models for the US mortgage portfolio under IFRS 9 and CECL. Used Python and cloud infrastructure.",
+    "citi": "Validated high-risk econometric loss forecasting models for Citi’s credit card portfolio for CCAR reporting. Contributed to automating internal workflow tracking and management using Python."
+  },
+  "tag": "deutsche-bank-quantitative-strategist-market-risk-4491020559"
+}
