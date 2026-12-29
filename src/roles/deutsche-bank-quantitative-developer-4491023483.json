@@ -1,0 +1,48 @@
+{
+  "company": "Deutsche Bank",
+  "title": "Quantitative Developer",
+  "intro": "I am a quantitative analyst on contract at HSBC, where I build and maintain high-performance C++ and Python systems for derivatives pricing and counterparty credit risk. At UBS, I estimated regulatory capital using Monte Carlo simulations and developed credit risk models. At Citi, I validated econometric loss forecasting models. My core skills are applied statistics, econometrics, and fixed-income and derivatives pricing. I am deeply interested in factor-based asset allocation, portfolio management, and computational finance.",
+  "skills": {
+    "conceptual": [
+      [
+        "Derivative Pricing",
+        "Fixed Income Pricing"
+      ],
+      [
+        "Computational Finance",
+        "Monte Carlo Simulation"
+      ],
+      [
+        "Applied Statistics",
+        "Econometrics"
+      ],
+      [
+        "Regulatory Capital",
+        "Credit Risk Modelling"
+      ]
+    ],
+    "implementation": [
+      [
+        "C++",
+        "Advanced Python"
+      ],
+      [
+        "Linux",
+        "Docker"
+      ],
+      [
+        "DevOps",
+        "Rust"
+      ],
+      [
+        "LLM Engineering (LangGraph)"
+      ]
+    ]
+  },
+  "experience": {
+    "hsbc": "Build and maintain high-performance C++ and Python pipelines for large-scale derivatives pricing and counterparty credit risk calculations. Implement pricing and risk models and help build autonomous LLM-powered analytics agents using LangGraph. Contract through Quanteam UK.",
+    "ubs": "Estimated loss distributions for illiquid positions across 500,000 Monte Carlo scenarios to calculate risk-based capital for regulatory reporting. Previously developed and maintained PD, LGD and EAD forecasting models for the US mortgage portfolio under IFRS 9 and CECL. Used Python and cloud infrastructure.",
+    "citi": "Validated high-risk econometric loss forecasting models for Citi’s credit card portfolio for CCAR reporting. Helped automate internal workflow tracking and management using Python."
+  },
+  "tag": "deutsche-bank-quantitative-developer-4491023483"
+}
