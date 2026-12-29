@@ -1,0 +1,47 @@
+{
+  "company": "Janus Henderson Investors",
+  "title": "Quantitative Developer",
+  "intro": "I am a quantitative analyst on contract at HSBC, where I build and maintain high-performance Python and C++ pipelines for derivatives pricing and counterparty credit risk. I also help build autonomous analytics agents using LangGraph. At UBS, I developed econometric forecasting models and estimated loss distributions using Monte Carlo simulations. I have published empirical research on volatility risk premium and skew in options markets. I am deeply interested in factor-based asset allocation, portfolio management, and computational finance. My core skills are applied statistics, econometrics, and fixed-income and derivatives pricing.",
+  "skills": {
+    "conceptual": [
+      [
+        "Applied Statistics",
+        "Econometrics"
+      ],
+      [
+        "Computational Finance"
+      ],
+      [
+        "Fixed Income Pricing",
+        "Derivative Pricing"
+      ],
+      [
+        "Monte Carlo Simulation"
+      ]
+    ],
+    "implementation": [
+      [
+        "Advanced Python",
+        "C++"
+      ],
+      [
+        "LLM Engineering (LangGraph)"
+      ],
+      [
+        "DevOps",
+        "Linux",
+        "Docker"
+      ],
+      [
+        "Rust",
+        "Cloud Infrastructure"
+      ]
+    ]
+  },
+  "experience": {
+    "hsbc": "Build and maintain high-performance Python and C++ pipelines for large-scale financial computations at HSBC through Quanteam UK. Implement derivatives pricing and counterparty credit risk models. Help build autonomous LLM-powered analytics agents using LangGraph.",
+    "ubs": "Estimated loss distributions for illiquid positions across 500,000 Monte Carlo scenarios for regulatory capital reporting. Developed and maintained PD, LGD and EAD forecasting models for the US mortgage portfolio under IFRS 9 and CECL. Used Python and cloud infrastructure.",
+    "citi": "Validated high-risk econometric loss forecasting models for Citi’s credit card portfolio for CCAR reporting. Helped automate internal workflow tracking and management using Python."
+  },
+  "tag": "janus-henderson-investors-quantitative-developer-4480094486"
+}
