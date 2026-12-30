@@ -1,0 +1,47 @@
+{
+  "company": "JPMorganChase",
+  "title": "Valuation Control Stress Testing - Associate",
+  "intro": "I am a quantitative analyst on contract at HSBC, where I implement models for derivatives pricing and counterparty credit risk. At UBS, I estimated loss distributions using Monte Carlo simulations for regulatory capital reporting and developed credit risk forecasting models. At Citi, I validated econometric loss forecasting models for CCAR reporting. I use Python in production for quantitative analysis and automation. My core skills are applied statistics, econometrics, and fixed-income and derivatives pricing. I am deeply interested in factor-based asset allocation, portfolio management, and computational finance.",
+  "skills": {
+    "conceptual": [
+      [
+        "Applied Statistics",
+        "Econometrics"
+      ],
+      [
+        "Derivative Pricing",
+        "Fixed Income Pricing"
+      ],
+      [
+        "Computational Finance"
+      ],
+      [
+        "Monte Carlo Simulation",
+        "Model Validation"
+      ]
+    ],
+    "implementation": [
+      [
+        "Advanced Python",
+        "C++"
+      ],
+      [
+        "Linux",
+        "Docker"
+      ],
+      [
+        "DevOps",
+        "Rust"
+      ],
+      [
+        "LLM Engineering (LangGraph)"
+      ]
+    ]
+  },
+  "experience": {
+    "hsbc": "Through Quanteam UK, implement pricing and counterparty credit risk models for derivatives. Build and maintain high-performance C++ and Python pipelines for large-scale financial computations. Contribute to the development of autonomous analytics agents using LangGraph.",
+    "ubs": "Estimated loss distributions for illiquid positions across 500,000 Monte Carlo scenarios to calculate risk-based capital for regulatory reporting. Developed and maintained PD, LGD and EAD forecasting models for the US mortgage portfolio under IFRS 9 and CECL. Used Python and cloud infrastructure.",
+    "citi": "Validated high-risk econometric loss forecasting models for Citi’s credit card portfolio for CCAR reporting. Helped automate internal workflow tracking and management using Python."
+  },
+  "tag": "jpmorganchase-valuation-control-stress-testin-4414280128"
+}
