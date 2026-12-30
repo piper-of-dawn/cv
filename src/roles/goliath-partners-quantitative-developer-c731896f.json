@@ -1,0 +1,43 @@
+{
+  "company": "Goliath Partners",
+  "title": "Quantitative Developer",
+  "intro": "I am a quantitative analyst on contract at HSBC, where I build and maintain high-performance C++ and Python pipelines for derivatives pricing and counterparty credit risk. At UBS, I developed credit risk models and estimated loss distributions using Monte Carlo simulations. My core skills are applied statistics, econometrics, and fixed-income and derivatives pricing. I am deeply interested in factor-based asset allocation, portfolio management, and computational finance. I hold master's degrees in Economics and Financial Engineering and am a Level II candidate in the CFA Program.",
+  "skills": {
+    "conceptual": [
+      [
+        "Computational Finance",
+        "Applied Statistics"
+      ],
+      [
+        "Fixed Income Pricing",
+        "Derivative Pricing"
+      ],
+      [
+        "Econometrics"
+      ]
+    ],
+    "implementation": [
+      [
+        "C++",
+        "Advanced Python"
+      ],
+      [
+        "Linux",
+        "Docker"
+      ],
+      [
+        "Rust",
+        "DevOps"
+      ],
+      [
+        "LLM Engineering (LangGraph)"
+      ]
+    ]
+  },
+  "experience": {
+    "hsbc": "Build and maintain high-performance C++ and Python pipelines for large-scale financial computations through Quanteam UK. Implement derivatives pricing and counterparty credit risk models. Helped build autonomous analytics agents using LangGraph.",
+    "ubs": "Estimated loss distributions for illiquid positions across 500,000 Monte Carlo scenarios for regulatory capital reporting. Previously developed and maintained PD, LGD and EAD forecasting models for the US mortgage portfolio under IFRS 9 and CECL. Used Python and cloud infrastructure.",
+    "citi": "Validated high-risk econometric loss forecasting models for Citi’s credit card portfolio for CCAR reporting. Helped automate internal workflow tracking and management using Python."
+  },
+  "tag": "goliath-partners-quantitative-developer-c731896f"
+}
