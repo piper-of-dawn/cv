@@ -1,0 +1,43 @@
+{
+  "company": "Kake",
+  "title": "Senior AI/LLM Engineer (Python)",
+  "intro": "At HSBC, I help build autonomous LLM-powered analytics agents using LangGraph and develop high-performance Python and C++ pipelines for financial computations. I use Python in production and have built an open-source Python library for comparing DataFrames. My experience also includes cloud infrastructure, Linux, Docker, and workflow automation. My core skills are applied statistics, econometrics, and fixed-income and derivatives pricing. I am deeply interested in factor-based asset allocation, portfolio management, and computational finance.",
+  "skills": {
+    "conceptual": [
+      [
+        "Applied Statistics",
+        "Econometrics"
+      ],
+      [
+        "Computational Finance"
+      ],
+      [
+        "Fixed Income Pricing",
+        "Derivative Pricing"
+      ]
+    ],
+    "implementation": [
+      [
+        "Advanced Python"
+      ],
+      [
+        "LLM Engineering (LangGraph)"
+      ],
+      [
+        "Docker",
+        "Linux",
+        "DevOps"
+      ],
+      [
+        "C++",
+        "Rust"
+      ]
+    ]
+  },
+  "experience": {
+    "hsbc": "Help build autonomous LLM-powered analytics agents using LangGraph. Develop and maintain high-performance Python and C++ pipelines for large-scale financial computations and implement derivatives pricing and counterparty credit risk models. Contracted through Quanteam UK.",
+    "ubs": "Used Python and cloud infrastructure to estimate loss distributions for illiquid positions across 500,000 Monte Carlo scenarios for regulatory capital reporting. Previously developed and maintained PD, LGD, and EAD forecasting models for the US mortgage portfolio under IFRS 9 and CECL.",
+    "citi": "Contributed to automating internal workflow tracking and management using Python. Validated high-risk econometric loss forecasting models for Citi’s credit card portfolio for CCAR reporting."
+  },
+  "tag": "kake-senior-ai-llm-engineer-python-f07d802d"
+}
