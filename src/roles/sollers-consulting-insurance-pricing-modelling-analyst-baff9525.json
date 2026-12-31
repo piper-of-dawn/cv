@@ -1,0 +1,50 @@
+{
+  "company": "Sollers Consulting",
+  "title": "Insurance Pricing Modelling Analyst",
+  "intro": "At UBS, I developed and maintained credit risk forecasting models and estimated loss distributions using Monte Carlo simulations. I currently implement derivatives pricing and counterparty credit risk models at HSBC, where I build and maintain high-performance Python and C++ pipelines. At Citi, I validated econometric loss forecasting models. My core skills are applied statistics, econometrics, and fixed-income and derivatives pricing. I am deeply interested in factor-based asset allocation, portfolio management, and computational finance. I hold master's degrees in Economics and Financial Engineering.",
+  "skills": {
+    "conceptual": [
+      [
+        "Applied Statistics",
+        "Econometrics"
+      ],
+      [
+        "Loss Forecasting",
+        "Risk Modelling"
+      ],
+      [
+        "Monte Carlo Simulation",
+        "Computational Finance"
+      ],
+      [
+        "Fixed Income Pricing",
+        "Derivative Pricing"
+      ]
+    ],
+    "implementation": [
+      [
+        "Advanced Python",
+        "C++"
+      ],
+      [
+        "Model Implementation",
+        "Model Validation"
+      ],
+      [
+        "Linux",
+        "Docker",
+        "DevOps"
+      ],
+      [
+        "Rust",
+        "LLM Engineering (LangGraph)"
+      ]
+    ]
+  },
+  "experience": {
+    "hsbc": "Implement derivatives pricing and counterparty credit risk models through Quanteam UK. Build and maintain high-performance Python and C++ pipelines for large-scale financial computations. Contributed to building autonomous analytics agents using LangGraph.",
+    "ubs": "Developed and maintained PD, LGD and EAD forecasting models for the US mortgage portfolio under IFRS 9 and CECL. Subsequently estimated loss distributions for illiquid positions across 500,000 Monte Carlo scenarios for regulatory capital reporting. Used Python and cloud infrastructure.",
+    "citi": "Validated high-risk econometric loss forecasting models for Citi’s credit card portfolio for CCAR reporting. Contributed to automating internal workflow tracking and management using Python."
+  },
+  "tag": "sollers-consulting-insurance-pricing-modelling-analyst-baff9525"
+}
