@@ -1,0 +1,46 @@
+{
+  "company": "Man Group",
+  "title": "Quantitative Developer – AHL",
+  "intro": "I am a quantitative analyst on contract at HSBC, where I build and maintain high-performance Python and C++ pipelines for derivatives pricing and counterparty credit risk. At UBS, I developed econometric forecasting models and estimated loss distributions using Monte Carlo simulations. I use Python in production and work with Linux, Docker, and automation. My core skills are applied statistics, econometrics, and fixed-income and derivatives pricing. I am deeply interested in factor-based asset allocation, portfolio management, and computational finance. I hold master's degrees in Economics and Financial Engineering.",
+  "skills": {
+    "conceptual": [
+      [
+        "Applied Statistics",
+        "Econometrics"
+      ],
+      [
+        "Computational Finance"
+      ],
+      [
+        "Monte Carlo Simulation"
+      ],
+      [
+        "Fixed Income Pricing",
+        "Derivative Pricing"
+      ]
+    ],
+    "implementation": [
+      [
+        "Advanced Python",
+        "Linux"
+      ],
+      [
+        "C++",
+        "Rust"
+      ],
+      [
+        "Docker",
+        "DevOps"
+      ],
+      [
+        "LLM Engineering (LangGraph)"
+      ]
+    ]
+  },
+  "experience": {
+    "hsbc": "Build and maintain high-performance Python and C++ pipelines for large-scale financial computations through Quanteam UK. Implement derivatives pricing and counterparty credit risk models. Helped build autonomous analytics agents using LangGraph.",
+    "ubs": "Estimated loss distributions for illiquid positions across 500,000 Monte Carlo scenarios for regulatory capital reporting. Developed and maintained PD, LGD, and EAD forecasting models for the US mortgage portfolio under IFRS 9 and CECL. Used Python and cloud infrastructure for quantitative modelling.",
+    "citi": "Validated high-risk econometric loss forecasting models for Citi’s credit card portfolio for CCAR reporting. Contributed to automating internal workflow tracking and management using Python."
+  },
+  "tag": "man-group-quantitative-developer-ahl-596f0c42"
+}
