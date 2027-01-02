@@ -1,0 +1,48 @@
+{
+  "company": "Goldman Sachs",
+  "title": "Core Engineering - London - Vice President - Software Engineering",
+  "intro": "I am a software engineer on contract at HSBC, where I build and maintain high-performance Python and C++ pipelines for derivatives pricing and counterparty credit risk. I also help build autonomous analytics agents using LangGraph. At UBS, I worked on large-scale Monte Carlo simulations and credit risk models using Python and cloud infrastructure. I developed an open-source Python library for comparing DataFrames. My core skills are applied statistics, econometrics, and fixed-income and derivatives pricing. I am deeply interested in factor-based asset allocation, portfolio management, and computational finance.",
+  "skills": {
+    "conceptual": [
+      [
+        "Computational Finance",
+        "Applied Statistics"
+      ],
+      [
+        "Econometrics",
+        "Monte Carlo Simulation"
+      ],
+      [
+        "Fixed Income Pricing",
+        "Derivative Pricing"
+      ],
+      [
+        "Credit Risk Modelling"
+      ]
+    ],
+    "implementation": [
+      [
+        "Advanced Python",
+        "C++"
+      ],
+      [
+        "Linux",
+        "Docker",
+        "DevOps"
+      ],
+      [
+        "LLM Engineering (LangGraph)"
+      ],
+      [
+        "Cloud Infrastructure",
+        "Rust"
+      ]
+    ]
+  },
+  "experience": {
+    "hsbc": "Build and maintain high-performance Python and C++ pipelines for large-scale derivatives pricing and counterparty credit risk computations. Implement pricing and risk models and help build autonomous LLM-powered analytics agents using LangGraph. Contracted through Quanteam UK.",
+    "ubs": "Estimated loss distributions for illiquid positions across 500,000 Monte Carlo scenarios for regulatory capital reporting. Developed and maintained PD, LGD and EAD forecasting models for the US mortgage portfolio under IFRS 9 and CECL. Used Python and cloud infrastructure.",
+    "citi": "Validated high-risk econometric loss forecasting models for the credit card portfolio's CCAR reporting. Helped automate internal workflow tracking and management using Python."
+  },
+  "tag": "goldman-sachs-core-engineering-london-vice-pr-60cd92e4"
+}
