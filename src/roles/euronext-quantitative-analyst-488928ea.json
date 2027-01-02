@@ -1,0 +1,46 @@
+{
+  "company": "Euronext",
+  "title": "Quantitative Analyst",
+  "intro": "I am a quantitative analyst on contract at HSBC, where I build and maintain Python and C++ systems for derivatives pricing and counterparty credit risk. I have published empirical research on volatility risk premium and skew in options markets. At UBS, I developed econometric forecasting models and estimated loss distributions using Monte Carlo simulations. My core skills are applied statistics, econometrics, and fixed-income and derivatives pricing. I am deeply interested in factor-based asset allocation, portfolio management, and computational finance.",
+  "skills": {
+    "conceptual": [
+      [
+        "Applied Statistics",
+        "Econometrics"
+      ],
+      [
+        "Computational Finance"
+      ],
+      [
+        "Derivative Pricing",
+        "Fixed Income Pricing"
+      ],
+      [
+        "Monte Carlo Simulation"
+      ]
+    ],
+    "implementation": [
+      [
+        "Advanced Python",
+        "C++"
+      ],
+      [
+        "Linux",
+        "Docker"
+      ],
+      [
+        "DevOps",
+        "Rust"
+      ],
+      [
+        "LLM Engineering (LangGraph)"
+      ]
+    ]
+  },
+  "experience": {
+    "hsbc": "Build and maintain high-performance Python and C++ pipelines for large-scale derivatives pricing and counterparty credit risk calculations through Quanteam UK. Implement pricing and risk models and contribute to developing autonomous analytics agents using LangGraph.",
+    "ubs": "Estimated loss distributions for illiquid positions across 500,000 Monte Carlo scenarios for regulatory capital reporting. Developed and maintained PD, LGD and EAD forecasting models for the US mortgage portfolio under IFRS 9 and CECL. Used Python and cloud infrastructure.",
+    "citi": "Validated high-risk econometric loss forecasting models for Citi’s credit card portfolio for CCAR reporting. Contributed to automating internal workflow tracking and management using Python."
+  },
+  "tag": "euronext-quantitative-analyst-488928ea"
+}
