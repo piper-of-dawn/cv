@@ -1,0 +1,46 @@
+{
+  "company": "PIMCO",
+  "title": "Quantitative Research Analyst",
+  "intro": "I am a quantitative analyst on contract at HSBC, where I implement derivatives pricing and counterparty credit risk models. At UBS, I estimated loss distributions using Monte Carlo simulations and developed econometric credit risk models. I have published research on volatility risk premium and skew in options markets. My core skills are applied statistics, econometrics, and fixed-income and derivatives pricing. I am deeply interested in factor-based asset allocation, portfolio management, and computational finance. I hold master's degrees in Economics and Financial Engineering and am a Level II candidate in the CFA Program.",
+  "skills": {
+    "conceptual": [
+      [
+        "Applied Statistics",
+        "Econometrics"
+      ],
+      [
+        "Fixed Income Pricing",
+        "Derivative Pricing"
+      ],
+      [
+        "Computational Finance"
+      ],
+      [
+        "Monte Carlo Simulation"
+      ]
+    ],
+    "implementation": [
+      [
+        "Advanced Python",
+        "C++"
+      ],
+      [
+        "Linux",
+        "Docker"
+      ],
+      [
+        "Rust",
+        "DevOps"
+      ],
+      [
+        "LLM Engineering (LangGraph)"
+      ]
+    ]
+  },
+  "experience": {
+    "hsbc": "Implement pricing and risk models for derivatives valuation and counterparty credit risk. Build and maintain high-performance C++ and Python pipelines for large-scale financial computations. Contributed to developing autonomous analytics agents using LangGraph.",
+    "ubs": "Estimated loss distributions for illiquid positions across 500,000 Monte Carlo scenarios to calculate regulatory risk-based capital. Previously developed and maintained PD, LGD and EAD forecasting models for the US mortgage portfolio under IFRS 9 and CECL. Used Python and cloud infrastructure for quantitative modelling.",
+    "citi": "Validated high-risk econometric models for forecasting credit card portfolio losses for CCAR reporting. Contributed to automating internal workflow tracking and management using Python."
+  },
+  "tag": "pimco-quantitative-research-analyst-9873f074"
+}
